@@ -1,0 +1,7 @@
+{
+  "name": "Gokak demo mill (synthetic)",
+  "mill_capacity_tcd": 5000,
+  "season_start": "2026-10-15",
+  "season_end": "2027-04-15",
+  "note": "Synthetic value; replace with the real TCD"
+}

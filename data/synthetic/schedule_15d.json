@@ -1,0 +1,7949 @@
+[
+  {
+    "date": "2026-12-18",
+    "village": "Ghataprabha",
+    "plot": "P-950",
+    "farmer": "F950",
+    "tonnes": 22.0,
+    "brix": 23.8,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-18",
+    "village": "Arabhavi",
+    "plot": "P-370",
+    "farmer": "F370",
+    "tonnes": 143.9,
+    "brix": 23.8,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-18",
+    "village": "Kaujalagi",
+    "plot": "P-804",
+    "farmer": "F804",
+    "tonnes": 137.6,
+    "brix": 23.6,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-18",
+    "village": "Ghataprabha",
+    "plot": "P-207",
+    "farmer": "F207",
+    "tonnes": 92.1,
+    "brix": 23.3,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-18",
+    "village": "Mudalagi",
+    "plot": "P-659",
+    "farmer": "F659",
+    "tonnes": 171.9,
+    "brix": 23.1,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-18",
+    "village": "Arabhavi",
+    "plot": "P-567",
+    "farmer": "F567",
+    "tonnes": 110.4,
+    "brix": 23.0,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-18",
+    "village": "Mudalagi",
+    "plot": "P-710",
+    "farmer": "F710",
+    "tonnes": 13.6,
+    "brix": 23.0,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-18",
+    "village": "Konnur",
+    "plot": "P-134",
+    "farmer": "F134",
+    "tonnes": 103.8,
+    "brix": 23.0,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-18",
+    "village": "Gokak",
+    "plot": "P-479",
+    "farmer": "F479",
+    "tonnes": 159.3,
+    "brix": 22.9,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-18",
+    "village": "Konnur",
+    "plot": "P-200",
+    "farmer": "F200",
+    "tonnes": 71.0,
+    "brix": 22.8,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-18",
+    "village": "Kallolli",
+    "plot": "P-902",
+    "farmer": "F902",
+    "tonnes": 39.0,
+    "brix": 22.8,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-18",
+    "village": "Konnur",
+    "plot": "P-910",
+    "farmer": "F910",
+    "tonnes": 86.4,
+    "brix": 22.8,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-18",
+    "village": "Kallolli",
+    "plot": "P-416",
+    "farmer": "F416",
+    "tonnes": 93.0,
+    "brix": 22.8,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-18",
+    "village": "Gokak",
+    "plot": "P-091",
+    "farmer": "F091",
+    "tonnes": 31.8,
+    "brix": 22.8,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-18",
+    "village": "Mamadapur",
+    "plot": "P-501",
+    "farmer": "F501",
+    "tonnes": 29.2,
+    "brix": 22.8,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-18",
+    "village": "Arabhavi",
+    "plot": "P-876",
+    "farmer": "F876",
+    "tonnes": 165.9,
+    "brix": 22.7,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-18",
+    "village": "Arabhavi",
+    "plot": "P-276",
+    "farmer": "F276",
+    "tonnes": 52.5,
+    "brix": 22.7,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-18",
+    "village": "Ghataprabha",
+    "plot": "P-006",
+    "farmer": "F006",
+    "tonnes": 156.4,
+    "brix": 22.7,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-18",
+    "village": "Konnur",
+    "plot": "P-096",
+    "farmer": "F096",
+    "tonnes": 179.4,
+    "brix": 22.6,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-18",
+    "village": "Arabhavi",
+    "plot": "P-730",
+    "farmer": "F730",
+    "tonnes": 129.6,
+    "brix": 22.6,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-18",
+    "village": "Kallolli",
+    "plot": "P-419",
+    "farmer": "F419",
+    "tonnes": 19.9,
+    "brix": 22.6,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-18",
+    "village": "Kaujalagi",
+    "plot": "P-037",
+    "farmer": "F037",
+    "tonnes": 18.6,
+    "brix": 22.5,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-18",
+    "village": "Konnur",
+    "plot": "P-999",
+    "farmer": "F999",
+    "tonnes": 139.5,
+    "brix": 22.5,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-18",
+    "village": "Gokak",
+    "plot": "P-005",
+    "farmer": "F005",
+    "tonnes": 126.4,
+    "brix": 22.5,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-18",
+    "village": "Gokak",
+    "plot": "P-828",
+    "farmer": "F828",
+    "tonnes": 44.8,
+    "brix": 22.5,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-18",
+    "village": "Arabhavi",
+    "plot": "P-748",
+    "farmer": "F748",
+    "tonnes": 169.7,
+    "brix": 22.5,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-18",
+    "village": "Konnur",
+    "plot": "P-318",
+    "farmer": "F318",
+    "tonnes": 169.9,
+    "brix": 22.4,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-18",
+    "village": "Arabhavi",
+    "plot": "P-927",
+    "farmer": "F927",
+    "tonnes": 25.3,
+    "brix": 22.4,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-18",
+    "village": "Gokak",
+    "plot": "P-018",
+    "farmer": "F018",
+    "tonnes": 121.6,
+    "brix": 22.4,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-18",
+    "village": "Gokak",
+    "plot": "P-236",
+    "farmer": "F236",
+    "tonnes": 167.8,
+    "brix": 22.4,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-18",
+    "village": "Mamadapur",
+    "plot": "P-628",
+    "farmer": "F628",
+    "tonnes": 107.1,
+    "brix": 22.4,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-18",
+    "village": "Mamadapur",
+    "plot": "P-896",
+    "farmer": "F896",
+    "tonnes": 35.5,
+    "brix": 22.3,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-18",
+    "village": "Konnur",
+    "plot": "P-384",
+    "farmer": "F384",
+    "tonnes": 114.1,
+    "brix": 22.3,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-18",
+    "village": "Gokak",
+    "plot": "P-832",
+    "farmer": "F832",
+    "tonnes": 119.1,
+    "brix": 22.3,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-18",
+    "village": "Ghataprabha",
+    "plot": "P-248",
+    "farmer": "F248",
+    "tonnes": 110.4,
+    "brix": 22.3,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-18",
+    "village": "Mudalagi",
+    "plot": "P-179",
+    "farmer": "F179",
+    "tonnes": 93.3,
+    "brix": 22.3,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-18",
+    "village": "Gokak",
+    "plot": "P-081",
+    "farmer": "F081",
+    "tonnes": 26.3,
+    "brix": 22.3,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-18",
+    "village": "Ghataprabha",
+    "plot": "P-866",
+    "farmer": "F866",
+    "tonnes": 81.7,
+    "brix": 22.3,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-18",
+    "village": "Gokak",
+    "plot": "P-452",
+    "farmer": "F452",
+    "tonnes": 172.6,
+    "brix": 22.2,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-18",
+    "village": "Arabhavi",
+    "plot": "P-012",
+    "farmer": "F012",
+    "tonnes": 49.0,
+    "brix": 22.2,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-18",
+    "village": "Kaujalagi",
+    "plot": "P-145",
+    "farmer": "F145",
+    "tonnes": 92.4,
+    "brix": 22.2,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-18",
+    "village": "Kaujalagi",
+    "plot": "P-476",
+    "farmer": "F476",
+    "tonnes": 101.9,
+    "brix": 22.2,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-18",
+    "village": "Kaujalagi",
+    "plot": "P-827",
+    "farmer": "F827",
+    "tonnes": 59.6,
+    "brix": 22.2,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-18",
+    "village": "Gokak",
+    "plot": "P-166",
+    "farmer": "F166",
+    "tonnes": 76.9,
+    "brix": 22.1,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-18",
+    "village": "Mudalagi",
+    "plot": "P-595",
+    "farmer": "F595",
+    "tonnes": 51.1,
+    "brix": 22.1,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-18",
+    "village": "Kaujalagi",
+    "plot": "P-346",
+    "farmer": "F346",
+    "tonnes": 97.8,
+    "brix": 22.1,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-18",
+    "village": "Mudalagi",
+    "plot": "P-343",
+    "farmer": "F343",
+    "tonnes": 66.2,
+    "brix": 22.1,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-18",
+    "village": "Kaujalagi",
+    "plot": "P-053",
+    "farmer": "F053",
+    "tonnes": 98.2,
+    "brix": 22.1,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-18",
+    "village": "Kaujalagi",
+    "plot": "P-596",
+    "farmer": "F596",
+    "tonnes": 178.9,
+    "brix": 22.1,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-18",
+    "village": "Arabhavi",
+    "plot": "P-376",
+    "farmer": "F376",
+    "tonnes": 48.1,
+    "brix": 22.1,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-18",
+    "village": "Arabhavi",
+    "plot": "P-477",
+    "farmer": "F477",
+    "tonnes": 147.4,
+    "brix": 22.1,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-19",
+    "village": "Gokak",
+    "plot": "P-484",
+    "farmer": "F484",
+    "tonnes": 127.3,
+    "brix": 22.1,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-19",
+    "village": "Kallolli",
+    "plot": "P-404",
+    "farmer": "F404",
+    "tonnes": 22.5,
+    "brix": 22.1,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-19",
+    "village": "Arabhavi",
+    "plot": "P-158",
+    "farmer": "F158",
+    "tonnes": 105.8,
+    "brix": 22.0,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-19",
+    "village": "Ghataprabha",
+    "plot": "P-016",
+    "farmer": "F016",
+    "tonnes": 19.8,
+    "brix": 22.0,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-19",
+    "village": "Kaujalagi",
+    "plot": "P-447",
+    "farmer": "F447",
+    "tonnes": 72.3,
+    "brix": 22.0,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-19",
+    "village": "Ghataprabha",
+    "plot": "P-600",
+    "farmer": "F600",
+    "tonnes": 34.0,
+    "brix": 22.0,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-19",
+    "village": "Gokak",
+    "plot": "P-620",
+    "farmer": "F620",
+    "tonnes": 137.8,
+    "brix": 22.0,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-19",
+    "village": "Mudalagi",
+    "plot": "P-732",
+    "farmer": "F732",
+    "tonnes": 28.0,
+    "brix": 22.0,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-19",
+    "village": "Gokak",
+    "plot": "P-723",
+    "farmer": "F723",
+    "tonnes": 40.2,
+    "brix": 21.9,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-19",
+    "village": "Konnur",
+    "plot": "P-941",
+    "farmer": "F941",
+    "tonnes": 120.2,
+    "brix": 21.9,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-19",
+    "village": "Konnur",
+    "plot": "P-796",
+    "farmer": "F796",
+    "tonnes": 29.9,
+    "brix": 21.9,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-19",
+    "village": "Arabhavi",
+    "plot": "P-648",
+    "farmer": "F648",
+    "tonnes": 147.1,
+    "brix": 21.9,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-19",
+    "village": "Kallolli",
+    "plot": "P-217",
+    "farmer": "F217",
+    "tonnes": 97.7,
+    "brix": 21.9,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-19",
+    "village": "Kallolli",
+    "plot": "P-826",
+    "farmer": "F826",
+    "tonnes": 137.8,
+    "brix": 21.9,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-19",
+    "village": "Mudalagi",
+    "plot": "P-378",
+    "farmer": "F378",
+    "tonnes": 158.0,
+    "brix": 21.9,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-19",
+    "village": "Gokak",
+    "plot": "P-523",
+    "farmer": "F523",
+    "tonnes": 89.5,
+    "brix": 21.9,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-19",
+    "village": "Ghataprabha",
+    "plot": "P-603",
+    "farmer": "F603",
+    "tonnes": 52.8,
+    "brix": 21.8,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-19",
+    "village": "Konnur",
+    "plot": "P-635",
+    "farmer": "F635",
+    "tonnes": 76.4,
+    "brix": 21.8,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-19",
+    "village": "Kaujalagi",
+    "plot": "P-320",
+    "farmer": "F320",
+    "tonnes": 48.3,
+    "brix": 21.8,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-19",
+    "village": "Mamadapur",
+    "plot": "P-075",
+    "farmer": "F075",
+    "tonnes": 22.6,
+    "brix": 21.8,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-19",
+    "village": "Kallolli",
+    "plot": "P-074",
+    "farmer": "F074",
+    "tonnes": 45.7,
+    "brix": 21.8,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-19",
+    "village": "Kallolli",
+    "plot": "P-861",
+    "farmer": "F861",
+    "tonnes": 51.1,
+    "brix": 21.8,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-19",
+    "village": "Kaujalagi",
+    "plot": "P-188",
+    "farmer": "F188",
+    "tonnes": 60.4,
+    "brix": 21.8,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-19",
+    "village": "Arabhavi",
+    "plot": "P-778",
+    "farmer": "F778",
+    "tonnes": 160.9,
+    "brix": 21.8,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-19",
+    "village": "Kaujalagi",
+    "plot": "P-446",
+    "farmer": "F446",
+    "tonnes": 76.8,
+    "brix": 21.7,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-19",
+    "village": "Kaujalagi",
+    "plot": "P-855",
+    "farmer": "F855",
+    "tonnes": 97.8,
+    "brix": 21.7,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-19",
+    "village": "Gokak",
+    "plot": "P-353",
+    "farmer": "F353",
+    "tonnes": 65.9,
+    "brix": 21.7,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-19",
+    "village": "Mamadapur",
+    "plot": "P-553",
+    "farmer": "F553",
+    "tonnes": 43.8,
+    "brix": 21.7,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-19",
+    "village": "Konnur",
+    "plot": "P-751",
+    "farmer": "F751",
+    "tonnes": 105.1,
+    "brix": 21.6,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-19",
+    "village": "Ghataprabha",
+    "plot": "P-421",
+    "farmer": "F421",
+    "tonnes": 152.0,
+    "brix": 21.6,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-19",
+    "village": "Konnur",
+    "plot": "P-915",
+    "farmer": "F915",
+    "tonnes": 75.8,
+    "brix": 21.6,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-19",
+    "village": "Kaujalagi",
+    "plot": "P-781",
+    "farmer": "F781",
+    "tonnes": 36.2,
+    "brix": 21.6,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-19",
+    "village": "Konnur",
+    "plot": "P-282",
+    "farmer": "F282",
+    "tonnes": 79.5,
+    "brix": 21.6,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-19",
+    "village": "Mamadapur",
+    "plot": "P-039",
+    "farmer": "F039",
+    "tonnes": 49.2,
+    "brix": 21.6,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-19",
+    "village": "Mamadapur",
+    "plot": "P-654",
+    "farmer": "F654",
+    "tonnes": 32.6,
+    "brix": 21.6,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-19",
+    "village": "Konnur",
+    "plot": "P-464",
+    "farmer": "F464",
+    "tonnes": 30.9,
+    "brix": 21.6,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-19",
+    "village": "Gokak",
+    "plot": "P-092",
+    "farmer": "F092",
+    "tonnes": 26.1,
+    "brix": 21.5,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-19",
+    "village": "Gokak",
+    "plot": "P-955",
+    "farmer": "F955",
+    "tonnes": 17.6,
+    "brix": 21.5,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-19",
+    "village": "Mamadapur",
+    "plot": "P-503",
+    "farmer": "F503",
+    "tonnes": 129.2,
+    "brix": 21.5,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-19",
+    "village": "Arabhavi",
+    "plot": "P-227",
+    "farmer": "F227",
+    "tonnes": 71.4,
+    "brix": 21.5,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-19",
+    "village": "Gokak",
+    "plot": "P-107",
+    "farmer": "F107",
+    "tonnes": 62.3,
+    "brix": 21.5,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-19",
+    "village": "Ghataprabha",
+    "plot": "P-538",
+    "farmer": "F538",
+    "tonnes": 96.4,
+    "brix": 21.5,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-19",
+    "village": "Kaujalagi",
+    "plot": "P-453",
+    "farmer": "F453",
+    "tonnes": 63.1,
+    "brix": 21.5,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-19",
+    "village": "Mudalagi",
+    "plot": "P-389",
+    "farmer": "F389",
+    "tonnes": 33.2,
+    "brix": 21.5,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-19",
+    "village": "Konnur",
+    "plot": "P-836",
+    "farmer": "F836",
+    "tonnes": 83.4,
+    "brix": 21.5,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-19",
+    "village": "Arabhavi",
+    "plot": "P-745",
+    "farmer": "F745",
+    "tonnes": 59.2,
+    "brix": 21.5,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-19",
+    "village": "Ghataprabha",
+    "plot": "P-961",
+    "farmer": "F961",
+    "tonnes": 28.7,
+    "brix": 21.5,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-19",
+    "village": "Kaujalagi",
+    "plot": "P-135",
+    "farmer": "F135",
+    "tonnes": 115.9,
+    "brix": 21.4,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-19",
+    "village": "Ghataprabha",
+    "plot": "P-859",
+    "farmer": "F859",
+    "tonnes": 92.8,
+    "brix": 21.4,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-19",
+    "village": "Konnur",
+    "plot": "P-516",
+    "farmer": "F516",
+    "tonnes": 103.7,
+    "brix": 21.4,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-19",
+    "village": "Mudalagi",
+    "plot": "P-163",
+    "farmer": "F163",
+    "tonnes": 26.9,
+    "brix": 21.4,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-19",
+    "village": "Arabhavi",
+    "plot": "P-651",
+    "farmer": "F651",
+    "tonnes": 16.2,
+    "brix": 21.4,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-19",
+    "village": "Konnur",
+    "plot": "P-812",
+    "farmer": "F812",
+    "tonnes": 59.9,
+    "brix": 21.4,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-19",
+    "village": "Arabhavi",
+    "plot": "P-545",
+    "farmer": "F545",
+    "tonnes": 84.6,
+    "brix": 21.4,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-19",
+    "village": "Konnur",
+    "plot": "P-588",
+    "farmer": "F588",
+    "tonnes": 57.9,
+    "brix": 21.4,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-19",
+    "village": "Mamadapur",
+    "plot": "P-130",
+    "farmer": "F130",
+    "tonnes": 64.8,
+    "brix": 21.4,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-19",
+    "village": "Mudalagi",
+    "plot": "P-964",
+    "farmer": "F964",
+    "tonnes": 165.7,
+    "brix": 21.4,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-19",
+    "village": "Kaujalagi",
+    "plot": "P-938",
+    "farmer": "F938",
+    "tonnes": 39.5,
+    "brix": 21.3,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-19",
+    "village": "Gokak",
+    "plot": "P-258",
+    "farmer": "F258",
+    "tonnes": 35.7,
+    "brix": 21.3,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-19",
+    "village": "Kaujalagi",
+    "plot": "P-647",
+    "farmer": "F647",
+    "tonnes": 14.9,
+    "brix": 21.3,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-19",
+    "village": "Gokak",
+    "plot": "P-364",
+    "farmer": "F364",
+    "tonnes": 100.6,
+    "brix": 21.3,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-19",
+    "village": "Kaujalagi",
+    "plot": "P-195",
+    "farmer": "F195",
+    "tonnes": 118.7,
+    "brix": 21.3,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-19",
+    "village": "Mudalagi",
+    "plot": "P-960",
+    "farmer": "F960",
+    "tonnes": 20.6,
+    "brix": 21.3,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-19",
+    "village": "Arabhavi",
+    "plot": "P-519",
+    "farmer": "F519",
+    "tonnes": 106.9,
+    "brix": 21.3,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-19",
+    "village": "Kallolli",
+    "plot": "P-750",
+    "farmer": "F750",
+    "tonnes": 92.7,
+    "brix": 21.3,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-19",
+    "village": "Mamadapur",
+    "plot": "P-223",
+    "farmer": "F223",
+    "tonnes": 61.1,
+    "brix": 21.3,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-19",
+    "village": "Mudalagi",
+    "plot": "P-278",
+    "farmer": "F278",
+    "tonnes": 40.1,
+    "brix": 21.3,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-19",
+    "village": "Mamadapur",
+    "plot": "P-605",
+    "farmer": "F605",
+    "tonnes": 55.1,
+    "brix": 21.3,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-20",
+    "village": "Mudalagi",
+    "plot": "P-473",
+    "farmer": "F473",
+    "tonnes": 130.1,
+    "brix": 21.3,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-20",
+    "village": "Kallolli",
+    "plot": "P-287",
+    "farmer": "F287",
+    "tonnes": 81.0,
+    "brix": 21.2,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-20",
+    "village": "Mamadapur",
+    "plot": "P-292",
+    "farmer": "F292",
+    "tonnes": 14.0,
+    "brix": 21.2,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-20",
+    "village": "Ghataprabha",
+    "plot": "P-296",
+    "farmer": "F296",
+    "tonnes": 140.3,
+    "brix": 21.2,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-20",
+    "village": "Konnur",
+    "plot": "P-688",
+    "farmer": "F688",
+    "tonnes": 111.5,
+    "brix": 21.2,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-20",
+    "village": "Mudalagi",
+    "plot": "P-839",
+    "farmer": "F839",
+    "tonnes": 46.7,
+    "brix": 21.2,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-20",
+    "village": "Mudalagi",
+    "plot": "P-333",
+    "farmer": "F333",
+    "tonnes": 62.3,
+    "brix": 21.2,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-20",
+    "village": "Ghataprabha",
+    "plot": "P-496",
+    "farmer": "F496",
+    "tonnes": 59.1,
+    "brix": 21.2,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-20",
+    "village": "Arabhavi",
+    "plot": "P-089",
+    "farmer": "F089",
+    "tonnes": 82.9,
+    "brix": 21.2,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-20",
+    "village": "Konnur",
+    "plot": "P-901",
+    "farmer": "F901",
+    "tonnes": 46.7,
+    "brix": 21.2,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-20",
+    "village": "Kallolli",
+    "plot": "P-415",
+    "farmer": "F415",
+    "tonnes": 138.9,
+    "brix": 21.2,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-20",
+    "village": "Mudalagi",
+    "plot": "P-898",
+    "farmer": "F898",
+    "tonnes": 133.4,
+    "brix": 21.2,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-20",
+    "village": "Kaujalagi",
+    "plot": "P-451",
+    "farmer": "F451",
+    "tonnes": 20.3,
+    "brix": 21.2,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-20",
+    "village": "Kallolli",
+    "plot": "P-460",
+    "farmer": "F460",
+    "tonnes": 66.2,
+    "brix": 21.2,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-20",
+    "village": "Kallolli",
+    "plot": "P-573",
+    "farmer": "F573",
+    "tonnes": 41.5,
+    "brix": 21.2,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-20",
+    "village": "Kallolli",
+    "plot": "P-755",
+    "farmer": "F755",
+    "tonnes": 29.1,
+    "brix": 21.2,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-20",
+    "village": "Ghataprabha",
+    "plot": "P-747",
+    "farmer": "F747",
+    "tonnes": 40.5,
+    "brix": 21.2,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-20",
+    "village": "Konnur",
+    "plot": "P-246",
+    "farmer": "F246",
+    "tonnes": 34.7,
+    "brix": 21.2,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-20",
+    "village": "Konnur",
+    "plot": "P-068",
+    "farmer": "F068",
+    "tonnes": 143.3,
+    "brix": 21.2,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-20",
+    "village": "Konnur",
+    "plot": "P-281",
+    "farmer": "F281",
+    "tonnes": 89.1,
+    "brix": 21.1,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-20",
+    "village": "Kallolli",
+    "plot": "P-779",
+    "farmer": "F779",
+    "tonnes": 39.1,
+    "brix": 21.1,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-20",
+    "village": "Ghataprabha",
+    "plot": "P-572",
+    "farmer": "F572",
+    "tonnes": 25.7,
+    "brix": 21.1,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-20",
+    "village": "Konnur",
+    "plot": "P-436",
+    "farmer": "F436",
+    "tonnes": 75.9,
+    "brix": 21.1,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-20",
+    "village": "Gokak",
+    "plot": "P-570",
+    "farmer": "F570",
+    "tonnes": 130.8,
+    "brix": 21.1,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-20",
+    "village": "Gokak",
+    "plot": "P-047",
+    "farmer": "F047",
+    "tonnes": 77.1,
+    "brix": 21.1,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-20",
+    "village": "Arabhavi",
+    "plot": "P-949",
+    "farmer": "F949",
+    "tonnes": 53.0,
+    "brix": 21.1,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-20",
+    "village": "Kaujalagi",
+    "plot": "P-841",
+    "farmer": "F841",
+    "tonnes": 48.1,
+    "brix": 21.1,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-20",
+    "village": "Kaujalagi",
+    "plot": "P-843",
+    "farmer": "F843",
+    "tonnes": 148.5,
+    "brix": 21.1,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-20",
+    "village": "Mamadapur",
+    "plot": "P-705",
+    "farmer": "F705",
+    "tonnes": 27.3,
+    "brix": 21.1,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-20",
+    "village": "Kaujalagi",
+    "plot": "P-956",
+    "farmer": "F956",
+    "tonnes": 150.1,
+    "brix": 21.1,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-20",
+    "village": "Arabhavi",
+    "plot": "P-174",
+    "farmer": "F174",
+    "tonnes": 88.6,
+    "brix": 21.1,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-20",
+    "village": "Gokak",
+    "plot": "P-319",
+    "farmer": "F319",
+    "tonnes": 46.3,
+    "brix": 21.1,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-20",
+    "village": "Gokak",
+    "plot": "P-686",
+    "farmer": "F686",
+    "tonnes": 42.4,
+    "brix": 21.1,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-20",
+    "village": "Mamadapur",
+    "plot": "P-078",
+    "farmer": "F078",
+    "tonnes": 34.7,
+    "brix": 21.1,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-20",
+    "village": "Mamadapur",
+    "plot": "P-434",
+    "farmer": "F434",
+    "tonnes": 99.4,
+    "brix": 21.0,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-20",
+    "village": "Kallolli",
+    "plot": "P-967",
+    "farmer": "F967",
+    "tonnes": 43.7,
+    "brix": 21.0,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-20",
+    "village": "Konnur",
+    "plot": "P-403",
+    "farmer": "F403",
+    "tonnes": 105.8,
+    "brix": 21.0,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-20",
+    "village": "Konnur",
+    "plot": "P-784",
+    "farmer": "F784",
+    "tonnes": 60.5,
+    "brix": 21.0,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-20",
+    "village": "Gokak",
+    "plot": "P-726",
+    "farmer": "F726",
+    "tonnes": 67.3,
+    "brix": 21.0,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-20",
+    "village": "Gokak",
+    "plot": "P-994",
+    "farmer": "F994",
+    "tonnes": 70.1,
+    "brix": 21.0,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-20",
+    "village": "Kaujalagi",
+    "plot": "P-492",
+    "farmer": "F492",
+    "tonnes": 76.6,
+    "brix": 21.0,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-20",
+    "village": "Konnur",
+    "plot": "P-852",
+    "farmer": "F852",
+    "tonnes": 52.3,
+    "brix": 21.0,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-20",
+    "village": "Ghataprabha",
+    "plot": "P-359",
+    "farmer": "F359",
+    "tonnes": 41.1,
+    "brix": 21.0,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-20",
+    "village": "Mamadapur",
+    "plot": "P-332",
+    "farmer": "F332",
+    "tonnes": 58.8,
+    "brix": 21.0,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-20",
+    "village": "Kaujalagi",
+    "plot": "P-354",
+    "farmer": "F354",
+    "tonnes": 38.8,
+    "brix": 21.0,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-20",
+    "village": "Ghataprabha",
+    "plot": "P-202",
+    "farmer": "F202",
+    "tonnes": 60.4,
+    "brix": 21.0,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-20",
+    "village": "Arabhavi",
+    "plot": "P-122",
+    "farmer": "F122",
+    "tonnes": 34.1,
+    "brix": 20.9,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-20",
+    "village": "Kallolli",
+    "plot": "P-914",
+    "farmer": "F914",
+    "tonnes": 113.3,
+    "brix": 20.9,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-20",
+    "village": "Mudalagi",
+    "plot": "P-575",
+    "farmer": "F575",
+    "tonnes": 30.9,
+    "brix": 20.9,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-20",
+    "village": "Kaujalagi",
+    "plot": "P-937",
+    "farmer": "F937",
+    "tonnes": 17.7,
+    "brix": 20.9,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-20",
+    "village": "Mudalagi",
+    "plot": "P-742",
+    "farmer": "F742",
+    "tonnes": 23.8,
+    "brix": 20.9,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-20",
+    "village": "Gokak",
+    "plot": "P-947",
+    "farmer": "F947",
+    "tonnes": 45.4,
+    "brix": 20.9,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-20",
+    "village": "Kaujalagi",
+    "plot": "P-226",
+    "farmer": "F226",
+    "tonnes": 20.6,
+    "brix": 20.9,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-20",
+    "village": "Gokak",
+    "plot": "P-580",
+    "farmer": "F580",
+    "tonnes": 161.2,
+    "brix": 20.9,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-20",
+    "village": "Kaujalagi",
+    "plot": "P-642",
+    "farmer": "F642",
+    "tonnes": 114.4,
+    "brix": 20.9,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-20",
+    "village": "Ghataprabha",
+    "plot": "P-329",
+    "farmer": "F329",
+    "tonnes": 22.1,
+    "brix": 20.9,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-20",
+    "village": "Konnur",
+    "plot": "P-609",
+    "farmer": "F609",
+    "tonnes": 16.8,
+    "brix": 20.9,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-20",
+    "village": "Mudalagi",
+    "plot": "P-119",
+    "farmer": "F119",
+    "tonnes": 19.4,
+    "brix": 20.9,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-20",
+    "village": "Kaujalagi",
+    "plot": "P-425",
+    "farmer": "F425",
+    "tonnes": 105.8,
+    "brix": 20.8,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-20",
+    "village": "Konnur",
+    "plot": "P-418",
+    "farmer": "F418",
+    "tonnes": 139.1,
+    "brix": 20.8,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-20",
+    "village": "Kaujalagi",
+    "plot": "P-916",
+    "farmer": "F916",
+    "tonnes": 86.4,
+    "brix": 20.8,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-20",
+    "village": "Kaujalagi",
+    "plot": "P-821",
+    "farmer": "F821",
+    "tonnes": 158.5,
+    "brix": 20.8,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-20",
+    "village": "Kallolli",
+    "plot": "P-444",
+    "farmer": "F444",
+    "tonnes": 138.5,
+    "brix": 20.8,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-20",
+    "village": "Mamadapur",
+    "plot": "P-123",
+    "farmer": "F123",
+    "tonnes": 32.1,
+    "brix": 20.8,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-20",
+    "village": "Konnur",
+    "plot": "P-900",
+    "farmer": "F900",
+    "tonnes": 41.7,
+    "brix": 20.8,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-20",
+    "village": "Konnur",
+    "plot": "P-228",
+    "farmer": "F228",
+    "tonnes": 75.3,
+    "brix": 20.8,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-20",
+    "village": "Gokak",
+    "plot": "P-260",
+    "farmer": "F260",
+    "tonnes": 156.5,
+    "brix": 20.8,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-21",
+    "village": "Ghataprabha",
+    "plot": "P-279",
+    "farmer": "F279",
+    "tonnes": 177.0,
+    "brix": 20.8,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-21",
+    "village": "Ghataprabha",
+    "plot": "P-314",
+    "farmer": "F314",
+    "tonnes": 111.8,
+    "brix": 20.8,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-21",
+    "village": "Kaujalagi",
+    "plot": "P-136",
+    "farmer": "F136",
+    "tonnes": 78.1,
+    "brix": 20.8,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-21",
+    "village": "Mamadapur",
+    "plot": "P-002",
+    "farmer": "F002",
+    "tonnes": 156.0,
+    "brix": 20.7,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-21",
+    "village": "Gokak",
+    "plot": "P-546",
+    "farmer": "F546",
+    "tonnes": 108.0,
+    "brix": 20.7,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-21",
+    "village": "Mudalagi",
+    "plot": "P-929",
+    "farmer": "F929",
+    "tonnes": 80.2,
+    "brix": 20.7,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-21",
+    "village": "Arabhavi",
+    "plot": "P-410",
+    "farmer": "F410",
+    "tonnes": 62.2,
+    "brix": 20.7,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-21",
+    "village": "Ghataprabha",
+    "plot": "P-885",
+    "farmer": "F885",
+    "tonnes": 68.5,
+    "brix": 20.7,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-21",
+    "village": "Mudalagi",
+    "plot": "P-591",
+    "farmer": "F591",
+    "tonnes": 89.9,
+    "brix": 20.7,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-21",
+    "village": "Mamadapur",
+    "plot": "P-862",
+    "farmer": "F862",
+    "tonnes": 79.8,
+    "brix": 20.7,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-21",
+    "village": "Kaujalagi",
+    "plot": "P-696",
+    "farmer": "F696",
+    "tonnes": 19.3,
+    "brix": 20.7,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-21",
+    "village": "Mamadapur",
+    "plot": "P-199",
+    "farmer": "F199",
+    "tonnes": 52.6,
+    "brix": 20.7,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-21",
+    "village": "Kallolli",
+    "plot": "P-257",
+    "farmer": "F257",
+    "tonnes": 20.9,
+    "brix": 20.7,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-21",
+    "village": "Arabhavi",
+    "plot": "P-530",
+    "farmer": "F530",
+    "tonnes": 17.1,
+    "brix": 20.7,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-21",
+    "village": "Konnur",
+    "plot": "P-003",
+    "farmer": "F003",
+    "tonnes": 80.9,
+    "brix": 20.6,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-21",
+    "village": "Kallolli",
+    "plot": "P-871",
+    "farmer": "F871",
+    "tonnes": 86.4,
+    "brix": 20.6,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-21",
+    "village": "Kallolli",
+    "plot": "P-216",
+    "farmer": "F216",
+    "tonnes": 174.6,
+    "brix": 20.6,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-21",
+    "village": "Kaujalagi",
+    "plot": "P-604",
+    "farmer": "F604",
+    "tonnes": 123.6,
+    "brix": 20.6,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-21",
+    "village": "Gokak",
+    "plot": "P-803",
+    "farmer": "F803",
+    "tonnes": 140.0,
+    "brix": 20.6,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-21",
+    "village": "Arabhavi",
+    "plot": "P-461",
+    "farmer": "F461",
+    "tonnes": 47.8,
+    "brix": 20.6,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-21",
+    "village": "Ghataprabha",
+    "plot": "P-555",
+    "farmer": "F555",
+    "tonnes": 153.6,
+    "brix": 20.6,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-21",
+    "village": "Kallolli",
+    "plot": "P-485",
+    "farmer": "F485",
+    "tonnes": 83.5,
+    "brix": 20.6,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-21",
+    "village": "Kallolli",
+    "plot": "P-615",
+    "farmer": "F615",
+    "tonnes": 111.9,
+    "brix": 20.6,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-21",
+    "village": "Kallolli",
+    "plot": "P-344",
+    "farmer": "F344",
+    "tonnes": 61.5,
+    "brix": 20.6,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-21",
+    "village": "Arabhavi",
+    "plot": "P-598",
+    "farmer": "F598",
+    "tonnes": 139.3,
+    "brix": 20.6,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-21",
+    "village": "Kallolli",
+    "plot": "P-067",
+    "farmer": "F067",
+    "tonnes": 130.9,
+    "brix": 20.6,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-21",
+    "village": "Arabhavi",
+    "plot": "P-624",
+    "farmer": "F624",
+    "tonnes": 62.2,
+    "brix": 20.5,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-21",
+    "village": "Konnur",
+    "plot": "P-330",
+    "farmer": "F330",
+    "tonnes": 83.1,
+    "brix": 20.5,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-21",
+    "village": "Arabhavi",
+    "plot": "P-275",
+    "farmer": "F275",
+    "tonnes": 83.2,
+    "brix": 20.5,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-21",
+    "village": "Gokak",
+    "plot": "P-704",
+    "farmer": "F704",
+    "tonnes": 71.9,
+    "brix": 20.5,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-21",
+    "village": "Kaujalagi",
+    "plot": "P-308",
+    "farmer": "F308",
+    "tonnes": 23.6,
+    "brix": 20.5,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-21",
+    "village": "Gokak",
+    "plot": "P-932",
+    "farmer": "F932",
+    "tonnes": 73.4,
+    "brix": 20.5,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-21",
+    "village": "Mudalagi",
+    "plot": "P-923",
+    "farmer": "F923",
+    "tonnes": 81.7,
+    "brix": 20.5,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-21",
+    "village": "Ghataprabha",
+    "plot": "P-426",
+    "farmer": "F426",
+    "tonnes": 45.1,
+    "brix": 20.5,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-21",
+    "village": "Mudalagi",
+    "plot": "P-845",
+    "farmer": "F845",
+    "tonnes": 53.2,
+    "brix": 20.4,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-21",
+    "village": "Kallolli",
+    "plot": "P-395",
+    "farmer": "F395",
+    "tonnes": 30.5,
+    "brix": 20.4,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-21",
+    "village": "Gokak",
+    "plot": "P-413",
+    "farmer": "F413",
+    "tonnes": 130.6,
+    "brix": 20.4,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-21",
+    "village": "Gokak",
+    "plot": "P-557",
+    "farmer": "F557",
+    "tonnes": 122.0,
+    "brix": 20.4,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-21",
+    "village": "Gokak",
+    "plot": "P-322",
+    "farmer": "F322",
+    "tonnes": 203.9,
+    "brix": 20.4,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-21",
+    "village": "Konnur",
+    "plot": "P-509",
+    "farmer": "F509",
+    "tonnes": 133.5,
+    "brix": 20.4,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-21",
+    "village": "Kaujalagi",
+    "plot": "P-921",
+    "farmer": "F921",
+    "tonnes": 40.3,
+    "brix": 20.4,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-21",
+    "village": "Mudalagi",
+    "plot": "P-997",
+    "farmer": "F997",
+    "tonnes": 73.9,
+    "brix": 20.4,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-21",
+    "village": "Konnur",
+    "plot": "P-571",
+    "farmer": "F571",
+    "tonnes": 24.5,
+    "brix": 20.4,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-21",
+    "village": "Konnur",
+    "plot": "P-041",
+    "farmer": "F041",
+    "tonnes": 149.6,
+    "brix": 20.3,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-21",
+    "village": "Gokak",
+    "plot": "P-722",
+    "farmer": "F722",
+    "tonnes": 26.1,
+    "brix": 20.3,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-21",
+    "village": "Kallolli",
+    "plot": "P-219",
+    "farmer": "F219",
+    "tonnes": 31.0,
+    "brix": 20.3,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-21",
+    "village": "Kaujalagi",
+    "plot": "P-764",
+    "farmer": "F764",
+    "tonnes": 134.2,
+    "brix": 20.3,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-21",
+    "village": "Kaujalagi",
+    "plot": "P-746",
+    "farmer": "F746",
+    "tonnes": 32.5,
+    "brix": 20.3,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-21",
+    "village": "Gokak",
+    "plot": "P-682",
+    "farmer": "F682",
+    "tonnes": 140.3,
+    "brix": 20.3,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-21",
+    "village": "Kaujalagi",
+    "plot": "P-169",
+    "farmer": "F169",
+    "tonnes": 39.2,
+    "brix": 20.3,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-21",
+    "village": "Mudalagi",
+    "plot": "P-161",
+    "farmer": "F161",
+    "tonnes": 19.0,
+    "brix": 20.3,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-21",
+    "village": "Arabhavi",
+    "plot": "P-156",
+    "farmer": "F156",
+    "tonnes": 40.8,
+    "brix": 20.3,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-21",
+    "village": "Ghataprabha",
+    "plot": "P-272",
+    "farmer": "F272",
+    "tonnes": 108.9,
+    "brix": 20.3,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-21",
+    "village": "Ghataprabha",
+    "plot": "P-469",
+    "farmer": "F469",
+    "tonnes": 46.1,
+    "brix": 20.2,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-21",
+    "village": "Gokak",
+    "plot": "P-662",
+    "farmer": "F662",
+    "tonnes": 35.2,
+    "brix": 20.2,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-21",
+    "village": "Konnur",
+    "plot": "P-042",
+    "farmer": "F042",
+    "tonnes": 136.8,
+    "brix": 20.2,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-21",
+    "village": "Ghataprabha",
+    "plot": "P-173",
+    "farmer": "F173",
+    "tonnes": 118.0,
+    "brix": 20.2,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-21",
+    "village": "Mudalagi",
+    "plot": "P-411",
+    "farmer": "F411",
+    "tonnes": 53.2,
+    "brix": 20.2,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-22",
+    "village": "Arabhavi",
+    "plot": "P-377",
+    "farmer": "F377",
+    "tonnes": 200.1,
+    "brix": 20.2,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-22",
+    "village": "Kaujalagi",
+    "plot": "P-440",
+    "farmer": "F440",
+    "tonnes": 84.3,
+    "brix": 20.2,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-22",
+    "village": "Kallolli",
+    "plot": "P-442",
+    "farmer": "F442",
+    "tonnes": 59.0,
+    "brix": 20.2,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-22",
+    "village": "Kaujalagi",
+    "plot": "P-677",
+    "farmer": "F677",
+    "tonnes": 108.3,
+    "brix": 20.2,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-22",
+    "village": "Ghataprabha",
+    "plot": "P-625",
+    "farmer": "F625",
+    "tonnes": 86.0,
+    "brix": 20.2,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-22",
+    "village": "Mamadapur",
+    "plot": "P-840",
+    "farmer": "F840",
+    "tonnes": 103.6,
+    "brix": 20.2,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-22",
+    "village": "Mudalagi",
+    "plot": "P-232",
+    "farmer": "F232",
+    "tonnes": 108.4,
+    "brix": 20.1,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-22",
+    "village": "Mamadapur",
+    "plot": "P-102",
+    "farmer": "F102",
+    "tonnes": 86.0,
+    "brix": 20.1,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-22",
+    "village": "Mamadapur",
+    "plot": "P-981",
+    "farmer": "F981",
+    "tonnes": 186.2,
+    "brix": 20.1,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-22",
+    "village": "Ghataprabha",
+    "plot": "P-621",
+    "farmer": "F621",
+    "tonnes": 117.6,
+    "brix": 20.1,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-22",
+    "village": "Ghataprabha",
+    "plot": "P-586",
+    "farmer": "F586",
+    "tonnes": 156.2,
+    "brix": 20.1,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-22",
+    "village": "Konnur",
+    "plot": "P-139",
+    "farmer": "F139",
+    "tonnes": 186.8,
+    "brix": 20.1,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-22",
+    "village": "Arabhavi",
+    "plot": "P-650",
+    "farmer": "F650",
+    "tonnes": 94.0,
+    "brix": 20.1,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-22",
+    "village": "Gokak",
+    "plot": "P-061",
+    "farmer": "F061",
+    "tonnes": 106.5,
+    "brix": 20.1,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-22",
+    "village": "Konnur",
+    "plot": "P-435",
+    "farmer": "F435",
+    "tonnes": 31.3,
+    "brix": 20.1,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-22",
+    "village": "Gokak",
+    "plot": "P-911",
+    "farmer": "F911",
+    "tonnes": 97.2,
+    "brix": 20.1,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-22",
+    "village": "Kallolli",
+    "plot": "P-375",
+    "farmer": "F375",
+    "tonnes": 49.8,
+    "brix": 20.1,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-22",
+    "village": "Ghataprabha",
+    "plot": "P-274",
+    "farmer": "F274",
+    "tonnes": 45.3,
+    "brix": 20.1,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-22",
+    "village": "Arabhavi",
+    "plot": "P-792",
+    "farmer": "F792",
+    "tonnes": 82.4,
+    "brix": 20.1,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-22",
+    "village": "Kallolli",
+    "plot": "P-665",
+    "farmer": "F665",
+    "tonnes": 48.1,
+    "brix": 20.0,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-22",
+    "village": "Arabhavi",
+    "plot": "P-021",
+    "farmer": "F021",
+    "tonnes": 109.0,
+    "brix": 20.0,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-22",
+    "village": "Mudalagi",
+    "plot": "P-968",
+    "farmer": "F968",
+    "tonnes": 94.9,
+    "brix": 20.0,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-22",
+    "village": "Kaujalagi",
+    "plot": "P-893",
+    "farmer": "F893",
+    "tonnes": 104.8,
+    "brix": 20.0,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-22",
+    "village": "Ghataprabha",
+    "plot": "P-088",
+    "farmer": "F088",
+    "tonnes": 14.3,
+    "brix": 20.0,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-22",
+    "village": "Mudalagi",
+    "plot": "P-544",
+    "farmer": "F544",
+    "tonnes": 97.7,
+    "brix": 20.0,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-22",
+    "village": "Konnur",
+    "plot": "P-417",
+    "farmer": "F417",
+    "tonnes": 72.4,
+    "brix": 20.0,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-22",
+    "village": "Kaujalagi",
+    "plot": "P-978",
+    "farmer": "F978",
+    "tonnes": 19.7,
+    "brix": 20.0,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-22",
+    "village": "Kallolli",
+    "plot": "P-355",
+    "farmer": "F355",
+    "tonnes": 102.8,
+    "brix": 20.0,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-22",
+    "village": "Kaujalagi",
+    "plot": "P-331",
+    "farmer": "F331",
+    "tonnes": 78.7,
+    "brix": 20.0,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-22",
+    "village": "Arabhavi",
+    "plot": "P-824",
+    "farmer": "F824",
+    "tonnes": 143.3,
+    "brix": 20.0,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-22",
+    "village": "Mamadapur",
+    "plot": "P-229",
+    "farmer": "F229",
+    "tonnes": 71.7,
+    "brix": 19.9,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-22",
+    "village": "Arabhavi",
+    "plot": "P-873",
+    "farmer": "F873",
+    "tonnes": 74.5,
+    "brix": 19.9,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-22",
+    "village": "Ghataprabha",
+    "plot": "P-657",
+    "farmer": "F657",
+    "tonnes": 71.5,
+    "brix": 19.9,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-22",
+    "village": "Mudalagi",
+    "plot": "P-637",
+    "farmer": "F637",
+    "tonnes": 55.7,
+    "brix": 19.9,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-22",
+    "village": "Mamadapur",
+    "plot": "P-204",
+    "farmer": "F204",
+    "tonnes": 44.7,
+    "brix": 19.9,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-22",
+    "village": "Kallolli",
+    "plot": "P-599",
+    "farmer": "F599",
+    "tonnes": 147.0,
+    "brix": 19.9,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-22",
+    "village": "Mudalagi",
+    "plot": "P-105",
+    "farmer": "F105",
+    "tonnes": 86.4,
+    "brix": 19.9,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-22",
+    "village": "Kaujalagi",
+    "plot": "P-315",
+    "farmer": "F315",
+    "tonnes": 82.8,
+    "brix": 19.9,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-22",
+    "village": "Arabhavi",
+    "plot": "P-813",
+    "farmer": "F813",
+    "tonnes": 79.3,
+    "brix": 19.9,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-22",
+    "village": "Arabhavi",
+    "plot": "P-837",
+    "farmer": "F837",
+    "tonnes": 133.0,
+    "brix": 19.9,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-22",
+    "village": "Kallolli",
+    "plot": "P-488",
+    "farmer": "F488",
+    "tonnes": 55.4,
+    "brix": 19.8,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-22",
+    "village": "Ghataprabha",
+    "plot": "P-286",
+    "farmer": "F286",
+    "tonnes": 74.6,
+    "brix": 19.8,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-22",
+    "village": "Mamadapur",
+    "plot": "P-383",
+    "farmer": "F383",
+    "tonnes": 18.8,
+    "brix": 19.8,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-22",
+    "village": "Arabhavi",
+    "plot": "P-254",
+    "farmer": "F254",
+    "tonnes": 119.5,
+    "brix": 19.8,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-22",
+    "village": "Mamadapur",
+    "plot": "P-095",
+    "farmer": "F095",
+    "tonnes": 56.1,
+    "brix": 19.8,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-22",
+    "village": "Kaujalagi",
+    "plot": "P-585",
+    "farmer": "F585",
+    "tonnes": 144.3,
+    "brix": 19.8,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-22",
+    "village": "Gokak",
+    "plot": "P-698",
+    "farmer": "F698",
+    "tonnes": 55.7,
+    "brix": 19.8,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-22",
+    "village": "Gokak",
+    "plot": "P-693",
+    "farmer": "F693",
+    "tonnes": 73.9,
+    "brix": 19.8,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-22",
+    "village": "Mamadapur",
+    "plot": "P-059",
+    "farmer": "F059",
+    "tonnes": 145.8,
+    "brix": 19.7,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-22",
+    "village": "Mamadapur",
+    "plot": "P-694",
+    "farmer": "F694",
+    "tonnes": 123.1,
+    "brix": 19.7,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-22",
+    "village": "Arabhavi",
+    "plot": "P-853",
+    "farmer": "F853",
+    "tonnes": 77.2,
+    "brix": 19.7,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-22",
+    "village": "Mudalagi",
+    "plot": "P-055",
+    "farmer": "F055",
+    "tonnes": 122.3,
+    "brix": 19.7,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-22",
+    "village": "Mamadapur",
+    "plot": "P-939",
+    "farmer": "F939",
+    "tonnes": 130.6,
+    "brix": 19.7,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-23",
+    "village": "Kaujalagi",
+    "plot": "P-645",
+    "farmer": "F645",
+    "tonnes": 90.6,
+    "brix": 19.7,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-23",
+    "village": "Mamadapur",
+    "plot": "P-171",
+    "farmer": "F171",
+    "tonnes": 36.6,
+    "brix": 19.7,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-23",
+    "village": "Konnur",
+    "plot": "P-342",
+    "farmer": "F342",
+    "tonnes": 28.2,
+    "brix": 19.7,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-23",
+    "village": "Arabhavi",
+    "plot": "P-756",
+    "farmer": "F756",
+    "tonnes": 18.1,
+    "brix": 19.7,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-23",
+    "village": "Kallolli",
+    "plot": "P-953",
+    "farmer": "F953",
+    "tonnes": 32.2,
+    "brix": 19.7,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-23",
+    "village": "Gokak",
+    "plot": "P-789",
+    "farmer": "F789",
+    "tonnes": 175.2,
+    "brix": 19.7,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-23",
+    "village": "Gokak",
+    "plot": "P-430",
+    "farmer": "F430",
+    "tonnes": 69.3,
+    "brix": 19.7,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-23",
+    "village": "Kallolli",
+    "plot": "P-725",
+    "farmer": "F725",
+    "tonnes": 111.8,
+    "brix": 19.6,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-23",
+    "village": "Gokak",
+    "plot": "P-154",
+    "farmer": "F154",
+    "tonnes": 38.6,
+    "brix": 19.6,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-23",
+    "village": "Konnur",
+    "plot": "P-291",
+    "farmer": "F291",
+    "tonnes": 17.7,
+    "brix": 19.6,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-23",
+    "village": "Konnur",
+    "plot": "P-887",
+    "farmer": "F887",
+    "tonnes": 78.7,
+    "brix": 19.6,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-23",
+    "village": "Ghataprabha",
+    "plot": "P-517",
+    "farmer": "F517",
+    "tonnes": 132.0,
+    "brix": 19.6,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-23",
+    "village": "Ghataprabha",
+    "plot": "P-054",
+    "farmer": "F054",
+    "tonnes": 132.3,
+    "brix": 19.6,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-23",
+    "village": "Mamadapur",
+    "plot": "P-989",
+    "farmer": "F989",
+    "tonnes": 118.3,
+    "brix": 19.6,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-23",
+    "village": "Gokak",
+    "plot": "P-754",
+    "farmer": "F754",
+    "tonnes": 142.8,
+    "brix": 19.6,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-23",
+    "village": "Mamadapur",
+    "plot": "P-972",
+    "farmer": "F972",
+    "tonnes": 41.8,
+    "brix": 19.6,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-23",
+    "village": "Ghataprabha",
+    "plot": "P-024",
+    "farmer": "F024",
+    "tonnes": 124.1,
+    "brix": 19.6,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-23",
+    "village": "Mudalagi",
+    "plot": "P-539",
+    "farmer": "F539",
+    "tonnes": 128.1,
+    "brix": 19.5,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-23",
+    "village": "Konnur",
+    "plot": "P-351",
+    "farmer": "F351",
+    "tonnes": 90.8,
+    "brix": 19.5,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-23",
+    "village": "Mamadapur",
+    "plot": "P-170",
+    "farmer": "F170",
+    "tonnes": 13.0,
+    "brix": 19.5,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-23",
+    "village": "Gokak",
+    "plot": "P-128",
+    "farmer": "F128",
+    "tonnes": 123.1,
+    "brix": 19.5,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-23",
+    "village": "Gokak",
+    "plot": "P-958",
+    "farmer": "F958",
+    "tonnes": 144.2,
+    "brix": 19.5,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-23",
+    "village": "Gokak",
+    "plot": "P-689",
+    "farmer": "F689",
+    "tonnes": 116.3,
+    "brix": 19.5,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-23",
+    "village": "Mudalagi",
+    "plot": "P-394",
+    "farmer": "F394",
+    "tonnes": 57.9,
+    "brix": 19.5,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-23",
+    "village": "Mudalagi",
+    "plot": "P-374",
+    "farmer": "F374",
+    "tonnes": 79.6,
+    "brix": 19.5,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-23",
+    "village": "Konnur",
+    "plot": "P-230",
+    "farmer": "F230",
+    "tonnes": 87.2,
+    "brix": 19.4,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-23",
+    "village": "Mudalagi",
+    "plot": "P-235",
+    "farmer": "F235",
+    "tonnes": 120.3,
+    "brix": 19.4,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-23",
+    "village": "Mudalagi",
+    "plot": "P-149",
+    "farmer": "F149",
+    "tonnes": 55.4,
+    "brix": 19.4,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-23",
+    "village": "Kaujalagi",
+    "plot": "P-711",
+    "farmer": "F711",
+    "tonnes": 113.5,
+    "brix": 19.4,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-23",
+    "village": "Arabhavi",
+    "plot": "P-716",
+    "farmer": "F716",
+    "tonnes": 32.9,
+    "brix": 19.4,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-23",
+    "village": "Arabhavi",
+    "plot": "P-560",
+    "farmer": "F560",
+    "tonnes": 139.5,
+    "brix": 19.4,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-23",
+    "village": "Kaujalagi",
+    "plot": "P-881",
+    "farmer": "F881",
+    "tonnes": 89.9,
+    "brix": 19.4,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-23",
+    "village": "Ghataprabha",
+    "plot": "P-780",
+    "farmer": "F780",
+    "tonnes": 142.6,
+    "brix": 19.4,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-23",
+    "village": "Arabhavi",
+    "plot": "P-658",
+    "farmer": "F658",
+    "tonnes": 97.9,
+    "brix": 19.4,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-23",
+    "village": "Gokak",
+    "plot": "P-205",
+    "farmer": "F205",
+    "tonnes": 89.6,
+    "brix": 19.4,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-23",
+    "village": "Kallolli",
+    "plot": "P-744",
+    "farmer": "F744",
+    "tonnes": 129.0,
+    "brix": 19.4,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-23",
+    "village": "Arabhavi",
+    "plot": "P-017",
+    "farmer": "F017",
+    "tonnes": 50.7,
+    "brix": 19.4,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-23",
+    "village": "Ghataprabha",
+    "plot": "P-970",
+    "farmer": "F970",
+    "tonnes": 38.4,
+    "brix": 19.4,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-23",
+    "village": "Konnur",
+    "plot": "P-552",
+    "farmer": "F552",
+    "tonnes": 25.2,
+    "brix": 19.3,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-23",
+    "village": "Arabhavi",
+    "plot": "P-127",
+    "farmer": "F127",
+    "tonnes": 67.7,
+    "brix": 19.3,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-23",
+    "village": "Mudalagi",
+    "plot": "P-408",
+    "farmer": "F408",
+    "tonnes": 161.7,
+    "brix": 19.3,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-23",
+    "village": "Konnur",
+    "plot": "P-528",
+    "farmer": "F528",
+    "tonnes": 25.7,
+    "brix": 19.3,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-23",
+    "village": "Mamadapur",
+    "plot": "P-795",
+    "farmer": "F795",
+    "tonnes": 62.4,
+    "brix": 19.3,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-23",
+    "village": "Arabhavi",
+    "plot": "P-497",
+    "farmer": "F497",
+    "tonnes": 43.0,
+    "brix": 19.3,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-23",
+    "village": "Ghataprabha",
+    "plot": "P-144",
+    "farmer": "F144",
+    "tonnes": 18.0,
+    "brix": 19.3,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-23",
+    "village": "Arabhavi",
+    "plot": "P-414",
+    "farmer": "F414",
+    "tonnes": 51.8,
+    "brix": 19.3,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-23",
+    "village": "Mamadapur",
+    "plot": "P-892",
+    "farmer": "F892",
+    "tonnes": 104.1,
+    "brix": 19.2,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-23",
+    "village": "Mamadapur",
+    "plot": "P-576",
+    "farmer": "F576",
+    "tonnes": 74.7,
+    "brix": 19.2,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-23",
+    "village": "Mudalagi",
+    "plot": "P-242",
+    "farmer": "F242",
+    "tonnes": 56.3,
+    "brix": 19.2,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-23",
+    "village": "Kallolli",
+    "plot": "P-224",
+    "farmer": "F224",
+    "tonnes": 87.9,
+    "brix": 19.2,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-23",
+    "village": "Mamadapur",
+    "plot": "P-240",
+    "farmer": "F240",
+    "tonnes": 133.4,
+    "brix": 19.2,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-23",
+    "village": "Konnur",
+    "plot": "P-988",
+    "farmer": "F988",
+    "tonnes": 66.4,
+    "brix": 19.2,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-23",
+    "village": "Konnur",
+    "plot": "P-825",
+    "farmer": "F825",
+    "tonnes": 47.0,
+    "brix": 19.2,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-23",
+    "village": "Mamadapur",
+    "plot": "P-987",
+    "farmer": "F987",
+    "tonnes": 21.2,
+    "brix": 19.2,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-23",
+    "village": "Ghataprabha",
+    "plot": "P-551",
+    "farmer": "F551",
+    "tonnes": 33.3,
+    "brix": 19.2,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-23",
+    "village": "Kallolli",
+    "plot": "P-494",
+    "farmer": "F494",
+    "tonnes": 81.6,
+    "brix": 19.2,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-23",
+    "village": "Kallolli",
+    "plot": "P-629",
+    "farmer": "F629",
+    "tonnes": 19.0,
+    "brix": 19.1,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-23",
+    "village": "Kaujalagi",
+    "plot": "P-466",
+    "farmer": "F466",
+    "tonnes": 149.0,
+    "brix": 19.1,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-23",
+    "village": "Arabhavi",
+    "plot": "P-172",
+    "farmer": "F172",
+    "tonnes": 18.1,
+    "brix": 19.1,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-23",
+    "village": "Mamadapur",
+    "plot": "P-349",
+    "farmer": "F349",
+    "tonnes": 41.6,
+    "brix": 19.1,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-23",
+    "village": "Konnur",
+    "plot": "P-948",
+    "farmer": "F948",
+    "tonnes": 111.1,
+    "brix": 19.1,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-23",
+    "village": "Ghataprabha",
+    "plot": "P-462",
+    "farmer": "F462",
+    "tonnes": 52.7,
+    "brix": 19.1,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-23",
+    "village": "Kallolli",
+    "plot": "P-500",
+    "farmer": "F500",
+    "tonnes": 28.0,
+    "brix": 19.1,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-23",
+    "village": "Arabhavi",
+    "plot": "P-420",
+    "farmer": "F420",
+    "tonnes": 49.8,
+    "brix": 19.0,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-23",
+    "village": "Arabhavi",
+    "plot": "P-028",
+    "farmer": "F028",
+    "tonnes": 33.7,
+    "brix": 19.0,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-24",
+    "village": "Arabhavi",
+    "plot": "P-904",
+    "farmer": "F904",
+    "tonnes": 102.4,
+    "brix": 18.9,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-24",
+    "village": "Ghataprabha",
+    "plot": "P-894",
+    "farmer": "F894",
+    "tonnes": 97.2,
+    "brix": 18.9,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-24",
+    "village": "Kaujalagi",
+    "plot": "P-559",
+    "farmer": "F559",
+    "tonnes": 160.1,
+    "brix": 18.9,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-24",
+    "village": "Kaujalagi",
+    "plot": "P-303",
+    "farmer": "F303",
+    "tonnes": 30.2,
+    "brix": 18.9,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-24",
+    "village": "Gokak",
+    "plot": "P-928",
+    "farmer": "F928",
+    "tonnes": 31.0,
+    "brix": 18.9,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-24",
+    "village": "Arabhavi",
+    "plot": "P-014",
+    "farmer": "F014",
+    "tonnes": 24.2,
+    "brix": 18.9,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-24",
+    "village": "Gokak",
+    "plot": "P-673",
+    "farmer": "F673",
+    "tonnes": 38.7,
+    "brix": 18.9,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-24",
+    "village": "Mudalagi",
+    "plot": "P-357",
+    "farmer": "F357",
+    "tonnes": 99.8,
+    "brix": 18.9,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-24",
+    "village": "Kaujalagi",
+    "plot": "P-294",
+    "farmer": "F294",
+    "tonnes": 65.0,
+    "brix": 18.8,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-24",
+    "village": "Konnur",
+    "plot": "P-117",
+    "farmer": "F117",
+    "tonnes": 72.9,
+    "brix": 18.8,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-24",
+    "village": "Mamadapur",
+    "plot": "P-120",
+    "farmer": "F120",
+    "tonnes": 34.2,
+    "brix": 18.8,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-24",
+    "village": "Konnur",
+    "plot": "P-773",
+    "farmer": "F773",
+    "tonnes": 70.2,
+    "brix": 18.8,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-24",
+    "village": "Ghataprabha",
+    "plot": "P-066",
+    "farmer": "F066",
+    "tonnes": 151.8,
+    "brix": 18.8,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-24",
+    "village": "Mudalagi",
+    "plot": "P-995",
+    "farmer": "F995",
+    "tonnes": 47.6,
+    "brix": 18.8,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-24",
+    "village": "Ghataprabha",
+    "plot": "P-917",
+    "farmer": "F917",
+    "tonnes": 104.3,
+    "brix": 18.8,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-24",
+    "village": "Arabhavi",
+    "plot": "P-759",
+    "farmer": "F759",
+    "tonnes": 125.2,
+    "brix": 18.8,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-24",
+    "village": "Mudalagi",
+    "plot": "P-998",
+    "farmer": "F998",
+    "tonnes": 39.7,
+    "brix": 18.7,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-24",
+    "village": "Mamadapur",
+    "plot": "P-478",
+    "farmer": "F478",
+    "tonnes": 23.6,
+    "brix": 18.7,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-24",
+    "village": "Kaujalagi",
+    "plot": "P-221",
+    "farmer": "F221",
+    "tonnes": 103.9,
+    "brix": 18.7,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-24",
+    "village": "Konnur",
+    "plot": "P-926",
+    "farmer": "F926",
+    "tonnes": 32.1,
+    "brix": 18.7,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-24",
+    "village": "Kallolli",
+    "plot": "P-382",
+    "farmer": "F382",
+    "tonnes": 106.5,
+    "brix": 18.7,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-24",
+    "village": "Mamadapur",
+    "plot": "P-112",
+    "farmer": "F112",
+    "tonnes": 131.4,
+    "brix": 18.7,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-24",
+    "village": "Arabhavi",
+    "plot": "P-977",
+    "farmer": "F977",
+    "tonnes": 39.7,
+    "brix": 18.6,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-24",
+    "village": "Arabhavi",
+    "plot": "P-310",
+    "farmer": "F310",
+    "tonnes": 54.2,
+    "brix": 18.6,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-24",
+    "village": "Ghataprabha",
+    "plot": "P-543",
+    "farmer": "F543",
+    "tonnes": 117.8,
+    "brix": 18.6,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-24",
+    "village": "Kaujalagi",
+    "plot": "P-441",
+    "farmer": "F441",
+    "tonnes": 65.3,
+    "brix": 18.5,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-24",
+    "village": "Arabhavi",
+    "plot": "P-799",
+    "farmer": "F799",
+    "tonnes": 37.2,
+    "brix": 18.5,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-24",
+    "village": "Mamadapur",
+    "plot": "P-992",
+    "farmer": "F992",
+    "tonnes": 65.7,
+    "brix": 18.5,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-24",
+    "village": "Arabhavi",
+    "plot": "P-758",
+    "farmer": "F758",
+    "tonnes": 119.8,
+    "brix": 18.5,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-24",
+    "village": "Konnur",
+    "plot": "P-013",
+    "farmer": "F013",
+    "tonnes": 123.1,
+    "brix": 18.5,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-24",
+    "village": "Ghataprabha",
+    "plot": "P-076",
+    "farmer": "F076",
+    "tonnes": 43.7,
+    "brix": 18.5,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-24",
+    "village": "Kaujalagi",
+    "plot": "P-912",
+    "farmer": "F912",
+    "tonnes": 67.5,
+    "brix": 18.5,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-24",
+    "village": "Ghataprabha",
+    "plot": "P-371",
+    "farmer": "F371",
+    "tonnes": 147.2,
+    "brix": 18.5,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-24",
+    "village": "Mamadapur",
+    "plot": "P-906",
+    "farmer": "F906",
+    "tonnes": 130.8,
+    "brix": 18.4,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-24",
+    "village": "Kaujalagi",
+    "plot": "P-729",
+    "farmer": "F729",
+    "tonnes": 120.4,
+    "brix": 18.4,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-24",
+    "village": "Arabhavi",
+    "plot": "P-640",
+    "farmer": "F640",
+    "tonnes": 44.3,
+    "brix": 18.4,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-24",
+    "village": "Kallolli",
+    "plot": "P-817",
+    "farmer": "F817",
+    "tonnes": 101.8,
+    "brix": 18.4,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-24",
+    "village": "Arabhavi",
+    "plot": "P-285",
+    "farmer": "F285",
+    "tonnes": 88.9,
+    "brix": 18.4,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-24",
+    "village": "Mudalagi",
+    "plot": "P-641",
+    "farmer": "F641",
+    "tonnes": 181.0,
+    "brix": 18.4,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-24",
+    "village": "Arabhavi",
+    "plot": "P-554",
+    "farmer": "F554",
+    "tonnes": 105.2,
+    "brix": 18.3,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-24",
+    "village": "Mamadapur",
+    "plot": "P-504",
+    "farmer": "F504",
+    "tonnes": 100.0,
+    "brix": 18.3,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-24",
+    "village": "Kallolli",
+    "plot": "P-321",
+    "farmer": "F321",
+    "tonnes": 34.6,
+    "brix": 18.3,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-24",
+    "village": "Gokak",
+    "plot": "P-561",
+    "farmer": "F561",
+    "tonnes": 19.0,
+    "brix": 18.3,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-24",
+    "village": "Kaujalagi",
+    "plot": "P-738",
+    "farmer": "F738",
+    "tonnes": 17.0,
+    "brix": 18.3,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-24",
+    "village": "Arabhavi",
+    "plot": "P-753",
+    "farmer": "F753",
+    "tonnes": 28.3,
+    "brix": 18.3,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-24",
+    "village": "Kaujalagi",
+    "plot": "P-313",
+    "farmer": "F313",
+    "tonnes": 164.7,
+    "brix": 18.3,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-24",
+    "village": "Konnur",
+    "plot": "P-612",
+    "farmer": "F612",
+    "tonnes": 35.8,
+    "brix": 18.2,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-24",
+    "village": "Konnur",
+    "plot": "P-245",
+    "farmer": "F245",
+    "tonnes": 28.3,
+    "brix": 18.2,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-24",
+    "village": "Kallolli",
+    "plot": "P-115",
+    "farmer": "F115",
+    "tonnes": 42.9,
+    "brix": 18.2,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-24",
+    "village": "Kaujalagi",
+    "plot": "P-033",
+    "farmer": "F033",
+    "tonnes": 49.4,
+    "brix": 18.2,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-24",
+    "village": "Gokak",
+    "plot": "P-708",
+    "farmer": "F708",
+    "tonnes": 29.4,
+    "brix": 18.2,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-24",
+    "village": "Kallolli",
+    "plot": "P-526",
+    "farmer": "F526",
+    "tonnes": 38.6,
+    "brix": 18.2,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-24",
+    "village": "Mudalagi",
+    "plot": "P-297",
+    "farmer": "F297",
+    "tonnes": 29.3,
+    "brix": 18.2,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-24",
+    "village": "Kaujalagi",
+    "plot": "P-388",
+    "farmer": "F388",
+    "tonnes": 29.8,
+    "brix": 18.1,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-24",
+    "village": "Mudalagi",
+    "plot": "P-153",
+    "farmer": "F153",
+    "tonnes": 70.0,
+    "brix": 18.1,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-24",
+    "village": "Gokak",
+    "plot": "P-295",
+    "farmer": "F295",
+    "tonnes": 66.9,
+    "brix": 18.1,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-24",
+    "village": "Kaujalagi",
+    "plot": "P-429",
+    "farmer": "F429",
+    "tonnes": 39.3,
+    "brix": 18.1,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-24",
+    "village": "Mamadapur",
+    "plot": "P-080",
+    "farmer": "F080",
+    "tonnes": 94.5,
+    "brix": 18.1,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-24",
+    "village": "Konnur",
+    "plot": "P-940",
+    "farmer": "F940",
+    "tonnes": 112.1,
+    "brix": 18.1,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-24",
+    "village": "Konnur",
+    "plot": "P-769",
+    "farmer": "F769",
+    "tonnes": 91.9,
+    "brix": 18.1,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-24",
+    "village": "Konnur",
+    "plot": "P-790",
+    "farmer": "F790",
+    "tonnes": 145.6,
+    "brix": 18.1,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-24",
+    "village": "Konnur",
+    "plot": "P-661",
+    "farmer": "F661",
+    "tonnes": 22.8,
+    "brix": 18.1,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-24",
+    "village": "Gokak",
+    "plot": "P-511",
+    "farmer": "F511",
+    "tonnes": 90.0,
+    "brix": 18.1,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-24",
+    "village": "Mudalagi",
+    "plot": "P-783",
+    "farmer": "F783",
+    "tonnes": 135.0,
+    "brix": 18.1,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-24",
+    "village": "Kallolli",
+    "plot": "P-986",
+    "farmer": "F986",
+    "tonnes": 112.7,
+    "brix": 18.0,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-25",
+    "village": "Kallolli",
+    "plot": "P-634",
+    "farmer": "F634",
+    "tonnes": 88.0,
+    "brix": 18.0,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-25",
+    "village": "Arabhavi",
+    "plot": "P-608",
+    "farmer": "F608",
+    "tonnes": 69.4,
+    "brix": 18.0,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-25",
+    "village": "Konnur",
+    "plot": "P-249",
+    "farmer": "F249",
+    "tonnes": 86.0,
+    "brix": 18.0,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-25",
+    "village": "Kallolli",
+    "plot": "P-943",
+    "farmer": "F943",
+    "tonnes": 148.4,
+    "brix": 18.0,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-25",
+    "village": "Kaujalagi",
+    "plot": "P-741",
+    "farmer": "F741",
+    "tonnes": 126.9,
+    "brix": 18.0,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-25",
+    "village": "Ghataprabha",
+    "plot": "P-959",
+    "farmer": "F959",
+    "tonnes": 27.9,
+    "brix": 17.9,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-25",
+    "village": "Konnur",
+    "plot": "P-159",
+    "farmer": "F159",
+    "tonnes": 90.6,
+    "brix": 17.9,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-25",
+    "village": "Ghataprabha",
+    "plot": "P-212",
+    "farmer": "F212",
+    "tonnes": 184.7,
+    "brix": 17.9,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-25",
+    "village": "Arabhavi",
+    "plot": "P-493",
+    "farmer": "F493",
+    "tonnes": 33.7,
+    "brix": 17.8,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-25",
+    "village": "Mudalagi",
+    "plot": "P-684",
+    "farmer": "F684",
+    "tonnes": 56.3,
+    "brix": 17.8,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-25",
+    "village": "Kaujalagi",
+    "plot": "P-301",
+    "farmer": "F301",
+    "tonnes": 114.8,
+    "brix": 17.8,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-25",
+    "village": "Konnur",
+    "plot": "P-655",
+    "farmer": "F655",
+    "tonnes": 15.8,
+    "brix": 17.8,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-25",
+    "village": "Ghataprabha",
+    "plot": "P-063",
+    "farmer": "F063",
+    "tonnes": 52.9,
+    "brix": 17.7,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-25",
+    "village": "Konnur",
+    "plot": "P-147",
+    "farmer": "F147",
+    "tonnes": 60.4,
+    "brix": 17.7,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-25",
+    "village": "Arabhavi",
+    "plot": "P-569",
+    "farmer": "F569",
+    "tonnes": 159.5,
+    "brix": 17.7,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-25",
+    "village": "Kaujalagi",
+    "plot": "P-399",
+    "farmer": "F399",
+    "tonnes": 93.3,
+    "brix": 17.7,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-25",
+    "village": "Konnur",
+    "plot": "P-672",
+    "farmer": "F672",
+    "tonnes": 64.2,
+    "brix": 17.7,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-25",
+    "village": "Kallolli",
+    "plot": "P-056",
+    "farmer": "F056",
+    "tonnes": 145.1,
+    "brix": 17.6,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-25",
+    "village": "Gokak",
+    "plot": "P-077",
+    "farmer": "F077",
+    "tonnes": 106.6,
+    "brix": 17.6,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-25",
+    "village": "Ghataprabha",
+    "plot": "P-631",
+    "farmer": "F631",
+    "tonnes": 115.5,
+    "brix": 17.6,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-25",
+    "village": "Konnur",
+    "plot": "P-148",
+    "farmer": "F148",
+    "tonnes": 85.3,
+    "brix": 17.6,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-25",
+    "village": "Mamadapur",
+    "plot": "P-565",
+    "farmer": "F565",
+    "tonnes": 80.8,
+    "brix": 17.6,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-25",
+    "village": "Mamadapur",
+    "plot": "P-206",
+    "farmer": "F206",
+    "tonnes": 148.8,
+    "brix": 17.6,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-25",
+    "village": "Kaujalagi",
+    "plot": "P-225",
+    "farmer": "F225",
+    "tonnes": 68.9,
+    "brix": 17.6,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-25",
+    "village": "Kallolli",
+    "plot": "P-237",
+    "farmer": "F237",
+    "tonnes": 159.2,
+    "brix": 17.5,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-25",
+    "village": "Mamadapur",
+    "plot": "P-259",
+    "farmer": "F259",
+    "tonnes": 29.5,
+    "brix": 17.5,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-25",
+    "village": "Mamadapur",
+    "plot": "P-390",
+    "farmer": "F390",
+    "tonnes": 74.1,
+    "brix": 17.5,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-25",
+    "village": "Konnur",
+    "plot": "P-267",
+    "farmer": "F267",
+    "tonnes": 22.8,
+    "brix": 17.5,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-25",
+    "village": "Arabhavi",
+    "plot": "P-400",
+    "farmer": "F400",
+    "tonnes": 111.9,
+    "brix": 17.5,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-25",
+    "village": "Konnur",
+    "plot": "P-562",
+    "farmer": "F562",
+    "tonnes": 71.5,
+    "brix": 17.4,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-25",
+    "village": "Gokak",
+    "plot": "P-627",
+    "farmer": "F627",
+    "tonnes": 55.0,
+    "brix": 17.4,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-25",
+    "village": "Mamadapur",
+    "plot": "P-505",
+    "farmer": "F505",
+    "tonnes": 37.2,
+    "brix": 17.4,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-25",
+    "village": "Konnur",
+    "plot": "P-965",
+    "farmer": "F965",
+    "tonnes": 128.2,
+    "brix": 17.4,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-25",
+    "village": "Mudalagi",
+    "plot": "P-566",
+    "farmer": "F566",
+    "tonnes": 133.1,
+    "brix": 17.4,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-25",
+    "village": "Ghataprabha",
+    "plot": "P-533",
+    "farmer": "F533",
+    "tonnes": 72.6,
+    "brix": 17.3,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-25",
+    "village": "Arabhavi",
+    "plot": "P-027",
+    "farmer": "F027",
+    "tonnes": 75.6,
+    "brix": 17.3,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-25",
+    "village": "Ghataprabha",
+    "plot": "P-889",
+    "farmer": "F889",
+    "tonnes": 106.0,
+    "brix": 17.3,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-25",
+    "village": "Mamadapur",
+    "plot": "P-702",
+    "farmer": "F702",
+    "tonnes": 172.0,
+    "brix": 17.3,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-25",
+    "village": "Gokak",
+    "plot": "P-502",
+    "farmer": "F502",
+    "tonnes": 90.4,
+    "brix": 17.3,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-25",
+    "village": "Kallolli",
+    "plot": "P-809",
+    "farmer": "F809",
+    "tonnes": 60.9,
+    "brix": 17.3,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-25",
+    "village": "Konnur",
+    "plot": "P-211",
+    "farmer": "F211",
+    "tonnes": 44.9,
+    "brix": 17.2,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-25",
+    "village": "Ghataprabha",
+    "plot": "P-527",
+    "farmer": "F527",
+    "tonnes": 137.3,
+    "brix": 17.2,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-25",
+    "village": "Kallolli",
+    "plot": "P-110",
+    "farmer": "F110",
+    "tonnes": 51.0,
+    "brix": 17.2,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-25",
+    "village": "Kallolli",
+    "plot": "P-890",
+    "farmer": "F890",
+    "tonnes": 101.0,
+    "brix": 17.2,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-25",
+    "village": "Ghataprabha",
+    "plot": "P-946",
+    "farmer": "F946",
+    "tonnes": 147.1,
+    "brix": 17.2,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-25",
+    "village": "Mudalagi",
+    "plot": "P-448",
+    "farmer": "F448",
+    "tonnes": 47.3,
+    "brix": 17.2,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-25",
+    "village": "Kaujalagi",
+    "plot": "P-884",
+    "farmer": "F884",
+    "tonnes": 26.6,
+    "brix": 17.1,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-25",
+    "village": "Arabhavi",
+    "plot": "P-289",
+    "farmer": "F289",
+    "tonnes": 147.2,
+    "brix": 17.1,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-25",
+    "village": "Arabhavi",
+    "plot": "P-913",
+    "farmer": "F913",
+    "tonnes": 77.9,
+    "brix": 17.1,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-25",
+    "village": "Gokak",
+    "plot": "P-184",
+    "farmer": "F184",
+    "tonnes": 118.9,
+    "brix": 17.1,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-25",
+    "village": "Konnur",
+    "plot": "P-458",
+    "farmer": "F458",
+    "tonnes": 96.3,
+    "brix": 17.0,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-25",
+    "village": "Kallolli",
+    "plot": "P-214",
+    "farmer": "F214",
+    "tonnes": 160.3,
+    "brix": 17.0,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-25",
+    "village": "Kaujalagi",
+    "plot": "P-455",
+    "farmer": "F455",
+    "tonnes": 85.1,
+    "brix": 16.9,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-25",
+    "village": "Mamadapur",
+    "plot": "P-407",
+    "farmer": "F407",
+    "tonnes": 118.9,
+    "brix": 16.8,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-26",
+    "village": "Mamadapur",
+    "plot": "P-480",
+    "farmer": "F480",
+    "tonnes": 63.8,
+    "brix": 16.8,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-26",
+    "village": "Mudalagi",
+    "plot": "P-534",
+    "farmer": "F534",
+    "tonnes": 215.8,
+    "brix": 16.8,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-26",
+    "village": "Ghataprabha",
+    "plot": "P-676",
+    "farmer": "F676",
+    "tonnes": 24.1,
+    "brix": 16.8,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-26",
+    "village": "Konnur",
+    "plot": "P-844",
+    "farmer": "F844",
+    "tonnes": 101.3,
+    "brix": 16.8,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-26",
+    "village": "Gokak",
+    "plot": "P-681",
+    "farmer": "F681",
+    "tonnes": 99.4,
+    "brix": 16.8,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-26",
+    "village": "Konnur",
+    "plot": "P-465",
+    "farmer": "F465",
+    "tonnes": 25.4,
+    "brix": 16.7,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-26",
+    "village": "Konnur",
+    "plot": "P-191",
+    "farmer": "F191",
+    "tonnes": 151.6,
+    "brix": 16.6,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-26",
+    "village": "Gokak",
+    "plot": "P-521",
+    "farmer": "F521",
+    "tonnes": 122.3,
+    "brix": 16.6,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-26",
+    "village": "Kallolli",
+    "plot": "P-347",
+    "farmer": "F347",
+    "tonnes": 30.2,
+    "brix": 16.5,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-26",
+    "village": "Arabhavi",
+    "plot": "P-740",
+    "farmer": "F740",
+    "tonnes": 133.6,
+    "brix": 16.5,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-26",
+    "village": "Arabhavi",
+    "plot": "P-577",
+    "farmer": "F577",
+    "tonnes": 39.6,
+    "brix": 16.5,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-26",
+    "village": "Mamadapur",
+    "plot": "P-666",
+    "farmer": "F666",
+    "tonnes": 101.2,
+    "brix": 16.5,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-26",
+    "village": "Kaujalagi",
+    "plot": "P-072",
+    "farmer": "F072",
+    "tonnes": 67.4,
+    "brix": 16.5,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-26",
+    "village": "Arabhavi",
+    "plot": "P-036",
+    "farmer": "F036",
+    "tonnes": 111.8,
+    "brix": 16.4,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-26",
+    "village": "Arabhavi",
+    "plot": "P-616",
+    "farmer": "F616",
+    "tonnes": 39.1,
+    "brix": 16.4,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-26",
+    "village": "Kallolli",
+    "plot": "P-086",
+    "farmer": "F086",
+    "tonnes": 171.1,
+    "brix": 16.4,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-26",
+    "village": "Kaujalagi",
+    "plot": "P-307",
+    "farmer": "F307",
+    "tonnes": 21.6,
+    "brix": 16.4,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-26",
+    "village": "Mudalagi",
+    "plot": "P-271",
+    "farmer": "F271",
+    "tonnes": 134.3,
+    "brix": 16.4,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-26",
+    "village": "Mudalagi",
+    "plot": "P-482",
+    "farmer": "F482",
+    "tonnes": 127.2,
+    "brix": 16.3,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-26",
+    "village": "Konnur",
+    "plot": "P-177",
+    "farmer": "F177",
+    "tonnes": 50.4,
+    "brix": 16.3,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-26",
+    "village": "Gokak",
+    "plot": "P-431",
+    "farmer": "F431",
+    "tonnes": 123.9,
+    "brix": 16.3,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-26",
+    "village": "Mudalagi",
+    "plot": "P-1000",
+    "farmer": "F1000",
+    "tonnes": 67.9,
+    "brix": 16.3,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-26",
+    "village": "Kaujalagi",
+    "plot": "P-326",
+    "farmer": "F326",
+    "tonnes": 44.7,
+    "brix": 16.3,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-26",
+    "village": "Konnur",
+    "plot": "P-193",
+    "farmer": "F193",
+    "tonnes": 58.6,
+    "brix": 16.2,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-26",
+    "village": "Kallolli",
+    "plot": "P-899",
+    "farmer": "F899",
+    "tonnes": 131.1,
+    "brix": 16.2,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-26",
+    "village": "Gokak",
+    "plot": "P-183",
+    "farmer": "F183",
+    "tonnes": 158.1,
+    "brix": 16.1,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-26",
+    "village": "Kaujalagi",
+    "plot": "P-772",
+    "farmer": "F772",
+    "tonnes": 133.2,
+    "brix": 16.1,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-26",
+    "village": "Konnur",
+    "plot": "P-875",
+    "farmer": "F875",
+    "tonnes": 112.9,
+    "brix": 16.1,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-26",
+    "village": "Kaujalagi",
+    "plot": "P-540",
+    "farmer": "F540",
+    "tonnes": 87.1,
+    "brix": 16.0,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-26",
+    "village": "Mudalagi",
+    "plot": "P-040",
+    "farmer": "F040",
+    "tonnes": 97.5,
+    "brix": 16.0,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-26",
+    "village": "Mamadapur",
+    "plot": "P-387",
+    "farmer": "F387",
+    "tonnes": 96.0,
+    "brix": 16.0,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-26",
+    "village": "Kallolli",
+    "plot": "P-691",
+    "farmer": "F691",
+    "tonnes": 73.6,
+    "brix": 16.0,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-26",
+    "village": "Arabhavi",
+    "plot": "P-093",
+    "farmer": "F093",
+    "tonnes": 138.0,
+    "brix": 16.0,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-26",
+    "village": "Arabhavi",
+    "plot": "P-185",
+    "farmer": "F185",
+    "tonnes": 111.3,
+    "brix": 16.0,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-26",
+    "village": "Kallolli",
+    "plot": "P-782",
+    "farmer": "F782",
+    "tonnes": 25.7,
+    "brix": 15.9,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-26",
+    "village": "Arabhavi",
+    "plot": "P-280",
+    "farmer": "F280",
+    "tonnes": 140.2,
+    "brix": 15.9,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-26",
+    "village": "Mamadapur",
+    "plot": "P-265",
+    "farmer": "F265",
+    "tonnes": 36.8,
+    "brix": 15.9,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-26",
+    "village": "Ghataprabha",
+    "plot": "P-924",
+    "farmer": "F924",
+    "tonnes": 147.0,
+    "brix": 15.9,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-26",
+    "village": "Kaujalagi",
+    "plot": "P-083",
+    "farmer": "F083",
+    "tonnes": 72.3,
+    "brix": 15.8,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-26",
+    "village": "Ghataprabha",
+    "plot": "P-820",
+    "farmer": "F820",
+    "tonnes": 26.0,
+    "brix": 15.8,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-26",
+    "village": "Konnur",
+    "plot": "P-854",
+    "farmer": "F854",
+    "tonnes": 63.2,
+    "brix": 15.7,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-26",
+    "village": "Kaujalagi",
+    "plot": "P-531",
+    "farmer": "F531",
+    "tonnes": 37.2,
+    "brix": 15.7,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-26",
+    "village": "Gokak",
+    "plot": "P-983",
+    "farmer": "F983",
+    "tonnes": 21.2,
+    "brix": 15.7,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-26",
+    "village": "Gokak",
+    "plot": "P-337",
+    "farmer": "F337",
+    "tonnes": 103.2,
+    "brix": 15.7,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-26",
+    "village": "Mudalagi",
+    "plot": "P-589",
+    "farmer": "F589",
+    "tonnes": 49.9,
+    "brix": 15.7,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-26",
+    "village": "Kaujalagi",
+    "plot": "P-467",
+    "farmer": "F467",
+    "tonnes": 103.9,
+    "brix": 15.7,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-26",
+    "village": "Kaujalagi",
+    "plot": "P-140",
+    "farmer": "F140",
+    "tonnes": 107.0,
+    "brix": 15.6,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-26",
+    "village": "Ghataprabha",
+    "plot": "P-785",
+    "farmer": "F785",
+    "tonnes": 83.3,
+    "brix": 15.6,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-26",
+    "village": "Mamadapur",
+    "plot": "P-009",
+    "farmer": "F009",
+    "tonnes": 93.8,
+    "brix": 15.6,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-26",
+    "village": "Ghataprabha",
+    "plot": "P-979",
+    "farmer": "F979",
+    "tonnes": 106.0,
+    "brix": 15.6,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-26",
+    "village": "Mudalagi",
+    "plot": "P-328",
+    "farmer": "F328",
+    "tonnes": 93.4,
+    "brix": 15.6,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-26",
+    "village": "Kaujalagi",
+    "plot": "P-550",
+    "farmer": "F550",
+    "tonnes": 62.4,
+    "brix": 15.5,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-26",
+    "village": "Ghataprabha",
+    "plot": "P-132",
+    "farmer": "F132",
+    "tonnes": 62.8,
+    "brix": 15.5,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-26",
+    "village": "Ghataprabha",
+    "plot": "P-925",
+    "farmer": "F925",
+    "tonnes": 182.3,
+    "brix": 15.5,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-26",
+    "village": "Konnur",
+    "plot": "P-969",
+    "farmer": "F969",
+    "tonnes": 42.4,
+    "brix": 15.5,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-27",
+    "village": "Kallolli",
+    "plot": "P-323",
+    "farmer": "F323",
+    "tonnes": 147.2,
+    "brix": 15.4,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-27",
+    "village": "Arabhavi",
+    "plot": "P-405",
+    "farmer": "F405",
+    "tonnes": 87.4,
+    "brix": 15.4,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-27",
+    "village": "Konnur",
+    "plot": "P-483",
+    "farmer": "F483",
+    "tonnes": 154.2,
+    "brix": 15.4,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-27",
+    "village": "Arabhavi",
+    "plot": "P-966",
+    "farmer": "F966",
+    "tonnes": 177.2,
+    "brix": 15.3,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-27",
+    "village": "Mudalagi",
+    "plot": "P-822",
+    "farmer": "F822",
+    "tonnes": 136.6,
+    "brix": 15.3,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-27",
+    "village": "Mudalagi",
+    "plot": "P-192",
+    "farmer": "F192",
+    "tonnes": 27.0,
+    "brix": 15.3,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-27",
+    "village": "Mudalagi",
+    "plot": "P-971",
+    "farmer": "F971",
+    "tonnes": 53.2,
+    "brix": 15.3,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-27",
+    "village": "Arabhavi",
+    "plot": "P-594",
+    "farmer": "F594",
+    "tonnes": 135.6,
+    "brix": 15.3,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-27",
+    "village": "Gokak",
+    "plot": "P-101",
+    "farmer": "F101",
+    "tonnes": 34.3,
+    "brix": 15.3,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-27",
+    "village": "Mudalagi",
+    "plot": "P-498",
+    "farmer": "F498",
+    "tonnes": 66.5,
+    "brix": 15.2,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-27",
+    "village": "Arabhavi",
+    "plot": "P-238",
+    "farmer": "F238",
+    "tonnes": 153.3,
+    "brix": 15.2,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-27",
+    "village": "Konnur",
+    "plot": "P-733",
+    "farmer": "F733",
+    "tonnes": 175.2,
+    "brix": 15.2,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-27",
+    "village": "Gokak",
+    "plot": "P-633",
+    "farmer": "F633",
+    "tonnes": 84.6,
+    "brix": 15.2,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-27",
+    "village": "Kallolli",
+    "plot": "P-324",
+    "farmer": "F324",
+    "tonnes": 36.6,
+    "brix": 15.2,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-27",
+    "village": "Kallolli",
+    "plot": "P-218",
+    "farmer": "F218",
+    "tonnes": 131.6,
+    "brix": 15.1,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-27",
+    "village": "Kaujalagi",
+    "plot": "P-583",
+    "farmer": "F583",
+    "tonnes": 126.4,
+    "brix": 15.1,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-27",
+    "village": "Ghataprabha",
+    "plot": "P-273",
+    "farmer": "F273",
+    "tonnes": 37.0,
+    "brix": 15.1,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-27",
+    "village": "Arabhavi",
+    "plot": "P-846",
+    "farmer": "F846",
+    "tonnes": 131.0,
+    "brix": 15.0,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-27",
+    "village": "Kaujalagi",
+    "plot": "P-143",
+    "farmer": "F143",
+    "tonnes": 21.7,
+    "brix": 15.0,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-27",
+    "village": "Mamadapur",
+    "plot": "P-495",
+    "farmer": "F495",
+    "tonnes": 38.5,
+    "brix": 15.0,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-27",
+    "village": "Mamadapur",
+    "plot": "P-895",
+    "farmer": "F895",
+    "tonnes": 35.2,
+    "brix": 15.0,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-27",
+    "village": "Konnur",
+    "plot": "P-660",
+    "farmer": "F660",
+    "tonnes": 183.4,
+    "brix": 14.9,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-27",
+    "village": "Mudalagi",
+    "plot": "P-208",
+    "farmer": "F208",
+    "tonnes": 122.6,
+    "brix": 14.9,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-27",
+    "village": "Ghataprabha",
+    "plot": "P-613",
+    "farmer": "F613",
+    "tonnes": 118.3,
+    "brix": 14.9,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-27",
+    "village": "Konnur",
+    "plot": "P-011",
+    "farmer": "F011",
+    "tonnes": 74.0,
+    "brix": 14.9,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-27",
+    "village": "Kallolli",
+    "plot": "P-807",
+    "farmer": "F807",
+    "tonnes": 150.7,
+    "brix": 14.8,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-27",
+    "village": "Konnur",
+    "plot": "P-918",
+    "farmer": "F918",
+    "tonnes": 57.3,
+    "brix": 14.7,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-27",
+    "village": "Kaujalagi",
+    "plot": "P-993",
+    "farmer": "F993",
+    "tonnes": 62.5,
+    "brix": 14.7,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-27",
+    "village": "Kaujalagi",
+    "plot": "P-724",
+    "farmer": "F724",
+    "tonnes": 34.9,
+    "brix": 14.7,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-27",
+    "village": "Mudalagi",
+    "plot": "P-489",
+    "farmer": "F489",
+    "tonnes": 36.8,
+    "brix": 14.7,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-27",
+    "village": "Konnur",
+    "plot": "P-106",
+    "farmer": "F106",
+    "tonnes": 59.8,
+    "brix": 14.6,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-27",
+    "village": "Gokak",
+    "plot": "P-897",
+    "farmer": "F897",
+    "tonnes": 134.5,
+    "brix": 14.6,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-27",
+    "village": "Kallolli",
+    "plot": "P-945",
+    "farmer": "F945",
+    "tonnes": 118.6,
+    "brix": 14.6,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-27",
+    "village": "Mamadapur",
+    "plot": "P-196",
+    "farmer": "F196",
+    "tonnes": 151.5,
+    "brix": 14.6,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-27",
+    "village": "Ghataprabha",
+    "plot": "P-368",
+    "farmer": "F368",
+    "tonnes": 46.1,
+    "brix": 14.5,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-27",
+    "village": "Mudalagi",
+    "plot": "P-814",
+    "farmer": "F814",
+    "tonnes": 135.2,
+    "brix": 14.5,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-27",
+    "village": "Mudalagi",
+    "plot": "P-842",
+    "farmer": "F842",
+    "tonnes": 43.4,
+    "brix": 14.4,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-27",
+    "village": "Kallolli",
+    "plot": "P-481",
+    "farmer": "F481",
+    "tonnes": 40.4,
+    "brix": 14.4,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-27",
+    "village": "Kallolli",
+    "plot": "P-491",
+    "farmer": "F491",
+    "tonnes": 127.8,
+    "brix": 14.4,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-27",
+    "village": "Konnur",
+    "plot": "P-678",
+    "farmer": "F678",
+    "tonnes": 101.1,
+    "brix": 14.3,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-27",
+    "village": "Mudalagi",
+    "plot": "P-302",
+    "farmer": "F302",
+    "tonnes": 109.8,
+    "brix": 14.3,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-27",
+    "village": "Ghataprabha",
+    "plot": "P-835",
+    "farmer": "F835",
+    "tonnes": 158.9,
+    "brix": 14.3,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-27",
+    "village": "Ghataprabha",
+    "plot": "P-030",
+    "farmer": "F030",
+    "tonnes": 163.4,
+    "brix": 14.2,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-27",
+    "village": "Mamadapur",
+    "plot": "P-111",
+    "farmer": "F111",
+    "tonnes": 68.9,
+    "brix": 14.2,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-27",
+    "village": "Kallolli",
+    "plot": "P-614",
+    "farmer": "F614",
+    "tonnes": 129.7,
+    "brix": 14.2,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-27",
+    "village": "Konnur",
+    "plot": "P-443",
+    "farmer": "F443",
+    "tonnes": 73.3,
+    "brix": 14.1,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-27",
+    "village": "Kaujalagi",
+    "plot": "P-270",
+    "farmer": "F270",
+    "tonnes": 90.1,
+    "brix": 14.1,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-27",
+    "village": "Kallolli",
+    "plot": "P-579",
+    "farmer": "F579",
+    "tonnes": 67.1,
+    "brix": 14.1,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-27",
+    "village": "Konnur",
+    "plot": "P-922",
+    "farmer": "F922",
+    "tonnes": 70.8,
+    "brix": 14.1,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-27",
+    "village": "Gokak",
+    "plot": "P-728",
+    "farmer": "F728",
+    "tonnes": 82.2,
+    "brix": 14.1,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-27",
+    "village": "Kallolli",
+    "plot": "P-051",
+    "farmer": "F051",
+    "tonnes": 97.3,
+    "brix": 14.1,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-28",
+    "village": "Ghataprabha",
+    "plot": "P-186",
+    "farmer": "F186",
+    "tonnes": 152.8,
+    "brix": 14.1,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-28",
+    "village": "Arabhavi",
+    "plot": "P-858",
+    "farmer": "F858",
+    "tonnes": 69.6,
+    "brix": 14.1,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-28",
+    "village": "Mamadapur",
+    "plot": "P-215",
+    "farmer": "F215",
+    "tonnes": 52.0,
+    "brix": 14.1,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-28",
+    "village": "Ghataprabha",
+    "plot": "P-176",
+    "farmer": "F176",
+    "tonnes": 45.1,
+    "brix": 14.0,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-28",
+    "village": "Arabhavi",
+    "plot": "P-152",
+    "farmer": "F152",
+    "tonnes": 80.0,
+    "brix": 14.0,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-28",
+    "village": "Konnur",
+    "plot": "P-787",
+    "farmer": "F787",
+    "tonnes": 73.0,
+    "brix": 14.0,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-28",
+    "village": "Arabhavi",
+    "plot": "P-639",
+    "farmer": "F639",
+    "tonnes": 40.6,
+    "brix": 14.0,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-28",
+    "village": "Arabhavi",
+    "plot": "P-369",
+    "farmer": "F369",
+    "tonnes": 146.2,
+    "brix": 13.9,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-28",
+    "village": "Konnur",
+    "plot": "P-529",
+    "farmer": "F529",
+    "tonnes": 18.3,
+    "brix": 13.9,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-28",
+    "village": "Gokak",
+    "plot": "P-934",
+    "farmer": "F934",
+    "tonnes": 29.4,
+    "brix": 13.9,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-28",
+    "village": "Kallolli",
+    "plot": "P-518",
+    "farmer": "F518",
+    "tonnes": 30.7,
+    "brix": 13.9,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-28",
+    "village": "Gokak",
+    "plot": "P-801",
+    "farmer": "F801",
+    "tonnes": 58.9,
+    "brix": 13.8,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-28",
+    "village": "Kallolli",
+    "plot": "P-762",
+    "farmer": "F762",
+    "tonnes": 43.6,
+    "brix": 13.8,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-28",
+    "village": "Mudalagi",
+    "plot": "P-848",
+    "farmer": "F848",
+    "tonnes": 63.3,
+    "brix": 13.8,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-28",
+    "village": "Ghataprabha",
+    "plot": "P-739",
+    "farmer": "F739",
+    "tonnes": 177.8,
+    "brix": 13.8,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-28",
+    "village": "Kallolli",
+    "plot": "P-833",
+    "farmer": "F833",
+    "tonnes": 52.6,
+    "brix": 13.8,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-28",
+    "village": "Konnur",
+    "plot": "P-847",
+    "farmer": "F847",
+    "tonnes": 40.8,
+    "brix": 13.7,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-28",
+    "village": "Kallolli",
+    "plot": "P-974",
+    "farmer": "F974",
+    "tonnes": 124.4,
+    "brix": 13.7,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-28",
+    "village": "Arabhavi",
+    "plot": "P-774",
+    "farmer": "F774",
+    "tonnes": 34.7,
+    "brix": 13.6,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-28",
+    "village": "Gokak",
+    "plot": "P-401",
+    "farmer": "F401",
+    "tonnes": 44.8,
+    "brix": 13.6,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-28",
+    "village": "Kallolli",
+    "plot": "P-690",
+    "farmer": "F690",
+    "tonnes": 36.6,
+    "brix": 13.6,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-28",
+    "village": "Mudalagi",
+    "plot": "P-975",
+    "farmer": "F975",
+    "tonnes": 83.7,
+    "brix": 13.6,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-28",
+    "village": "Arabhavi",
+    "plot": "P-685",
+    "farmer": "F685",
+    "tonnes": 81.1,
+    "brix": 13.6,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-28",
+    "village": "Arabhavi",
+    "plot": "P-712",
+    "farmer": "F712",
+    "tonnes": 128.3,
+    "brix": 13.6,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-28",
+    "village": "Gokak",
+    "plot": "P-963",
+    "farmer": "F963",
+    "tonnes": 39.6,
+    "brix": 13.6,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-28",
+    "village": "Gokak",
+    "plot": "P-905",
+    "farmer": "F905",
+    "tonnes": 120.7,
+    "brix": 13.6,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-28",
+    "village": "Kallolli",
+    "plot": "P-335",
+    "farmer": "F335",
+    "tonnes": 103.8,
+    "brix": 13.6,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-28",
+    "village": "Kallolli",
+    "plot": "P-891",
+    "farmer": "F891",
+    "tonnes": 134.9,
+    "brix": 13.5,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-28",
+    "village": "Mamadapur",
+    "plot": "P-045",
+    "farmer": "F045",
+    "tonnes": 124.9,
+    "brix": 13.5,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-28",
+    "village": "Kallolli",
+    "plot": "P-667",
+    "farmer": "F667",
+    "tonnes": 153.1,
+    "brix": 13.5,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-28",
+    "village": "Gokak",
+    "plot": "P-512",
+    "farmer": "F512",
+    "tonnes": 79.6,
+    "brix": 13.5,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-28",
+    "village": "Mamadapur",
+    "plot": "P-499",
+    "farmer": "F499",
+    "tonnes": 165.4,
+    "brix": 13.5,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-28",
+    "village": "Arabhavi",
+    "plot": "P-707",
+    "farmer": "F707",
+    "tonnes": 128.8,
+    "brix": 13.4,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-28",
+    "village": "Mudalagi",
+    "plot": "P-367",
+    "farmer": "F367",
+    "tonnes": 42.9,
+    "brix": 13.4,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-28",
+    "village": "Mudalagi",
+    "plot": "P-239",
+    "farmer": "F239",
+    "tonnes": 69.2,
+    "brix": 13.4,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-28",
+    "village": "Gokak",
+    "plot": "P-459",
+    "farmer": "F459",
+    "tonnes": 66.7,
+    "brix": 13.2,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-28",
+    "village": "Kaujalagi",
+    "plot": "P-393",
+    "farmer": "F393",
+    "tonnes": 99.6,
+    "brix": 13.2,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-28",
+    "village": "Mamadapur",
+    "plot": "P-007",
+    "farmer": "F007",
+    "tonnes": 36.1,
+    "brix": 13.2,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-28",
+    "village": "Gokak",
+    "plot": "P-114",
+    "farmer": "F114",
+    "tonnes": 146.5,
+    "brix": 13.1,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-28",
+    "village": "Arabhavi",
+    "plot": "P-197",
+    "farmer": "F197",
+    "tonnes": 24.7,
+    "brix": 13.1,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-28",
+    "village": "Kallolli",
+    "plot": "P-385",
+    "farmer": "F385",
+    "tonnes": 68.3,
+    "brix": 13.1,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-28",
+    "village": "Kaujalagi",
+    "plot": "P-703",
+    "farmer": "F703",
+    "tonnes": 21.4,
+    "brix": 13.1,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-28",
+    "village": "Kallolli",
+    "plot": "P-198",
+    "farmer": "F198",
+    "tonnes": 152.3,
+    "brix": 13.1,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-28",
+    "village": "Kallolli",
+    "plot": "P-406",
+    "farmer": "F406",
+    "tonnes": 49.1,
+    "brix": 13.1,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-28",
+    "village": "Ghataprabha",
+    "plot": "P-138",
+    "farmer": "F138",
+    "tonnes": 24.7,
+    "brix": 13.1,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-28",
+    "village": "Mamadapur",
+    "plot": "P-348",
+    "farmer": "F348",
+    "tonnes": 61.7,
+    "brix": 13.0,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-28",
+    "village": "Ghataprabha",
+    "plot": "P-019",
+    "farmer": "F019",
+    "tonnes": 125.6,
+    "brix": 13.0,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-28",
+    "village": "Kallolli",
+    "plot": "P-522",
+    "farmer": "F522",
+    "tonnes": 98.9,
+    "brix": 13.0,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-28",
+    "village": "Kallolli",
+    "plot": "P-935",
+    "farmer": "F935",
+    "tonnes": 54.6,
+    "brix": 13.0,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-28",
+    "village": "Mudalagi",
+    "plot": "P-433",
+    "farmer": "F433",
+    "tonnes": 112.2,
+    "brix": 12.9,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-28",
+    "village": "Kallolli",
+    "plot": "P-952",
+    "farmer": "F952",
+    "tonnes": 101.5,
+    "brix": 12.9,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-28",
+    "village": "Mudalagi",
+    "plot": "P-189",
+    "farmer": "F189",
+    "tonnes": 37.0,
+    "brix": 12.9,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-28",
+    "village": "Arabhavi",
+    "plot": "P-653",
+    "farmer": "F653",
+    "tonnes": 165.8,
+    "brix": 12.9,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-28",
+    "village": "Kallolli",
+    "plot": "P-720",
+    "farmer": "F720",
+    "tonnes": 101.0,
+    "brix": 12.9,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-28",
+    "village": "Kallolli",
+    "plot": "P-669",
+    "farmer": "F669",
+    "tonnes": 61.7,
+    "brix": 12.8,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-28",
+    "village": "Kallolli",
+    "plot": "P-951",
+    "farmer": "F951",
+    "tonnes": 70.3,
+    "brix": 12.8,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-28",
+    "village": "Ghataprabha",
+    "plot": "P-181",
+    "farmer": "F181",
+    "tonnes": 121.6,
+    "brix": 12.8,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-28",
+    "village": "Mudalagi",
+    "plot": "P-305",
+    "farmer": "F305",
+    "tonnes": 96.8,
+    "brix": 12.7,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-28",
+    "village": "Kaujalagi",
+    "plot": "P-057",
+    "farmer": "F057",
+    "tonnes": 101.9,
+    "brix": 12.6,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-29",
+    "village": "Mudalagi",
+    "plot": "P-103",
+    "farmer": "F103",
+    "tonnes": 176.8,
+    "brix": 12.6,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-29",
+    "village": "Kaujalagi",
+    "plot": "P-222",
+    "farmer": "F222",
+    "tonnes": 23.7,
+    "brix": 12.6,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-29",
+    "village": "Arabhavi",
+    "plot": "P-472",
+    "farmer": "F472",
+    "tonnes": 147.7,
+    "brix": 12.6,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-29",
+    "village": "Kaujalagi",
+    "plot": "P-611",
+    "farmer": "F611",
+    "tonnes": 98.6,
+    "brix": 12.6,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-29",
+    "village": "Kallolli",
+    "plot": "P-520",
+    "farmer": "F520",
+    "tonnes": 25.0,
+    "brix": 12.5,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-29",
+    "village": "Gokak",
+    "plot": "P-243",
+    "farmer": "F243",
+    "tonnes": 132.4,
+    "brix": 12.5,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-29",
+    "village": "Ghataprabha",
+    "plot": "P-679",
+    "farmer": "F679",
+    "tonnes": 108.5,
+    "brix": 12.5,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-29",
+    "village": "Konnur",
+    "plot": "P-352",
+    "farmer": "F352",
+    "tonnes": 52.4,
+    "brix": 12.5,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-29",
+    "village": "Gokak",
+    "plot": "P-300",
+    "farmer": "F300",
+    "tonnes": 63.0,
+    "brix": 12.5,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-29",
+    "village": "Kallolli",
+    "plot": "P-709",
+    "farmer": "F709",
+    "tonnes": 133.1,
+    "brix": 12.4,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-29",
+    "village": "Konnur",
+    "plot": "P-097",
+    "farmer": "F097",
+    "tonnes": 54.4,
+    "brix": 12.4,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-29",
+    "village": "Kaujalagi",
+    "plot": "P-860",
+    "farmer": "F860",
+    "tonnes": 131.6,
+    "brix": 12.4,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-29",
+    "village": "Mudalagi",
+    "plot": "P-864",
+    "farmer": "F864",
+    "tonnes": 110.1,
+    "brix": 12.4,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-29",
+    "village": "Kaujalagi",
+    "plot": "P-164",
+    "farmer": "F164",
+    "tonnes": 80.5,
+    "brix": 12.3,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-29",
+    "village": "Kallolli",
+    "plot": "P-264",
+    "farmer": "F264",
+    "tonnes": 45.8,
+    "brix": 12.3,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-29",
+    "village": "Gokak",
+    "plot": "P-558",
+    "farmer": "F558",
+    "tonnes": 51.4,
+    "brix": 12.3,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-29",
+    "village": "Kallolli",
+    "plot": "P-290",
+    "farmer": "F290",
+    "tonnes": 24.9,
+    "brix": 12.3,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-29",
+    "village": "Kallolli",
+    "plot": "P-358",
+    "farmer": "F358",
+    "tonnes": 31.3,
+    "brix": 12.3,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-29",
+    "village": "Gokak",
+    "plot": "P-146",
+    "farmer": "F146",
+    "tonnes": 46.8,
+    "brix": 12.3,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-29",
+    "village": "Konnur",
+    "plot": "P-715",
+    "farmer": "F715",
+    "tonnes": 82.2,
+    "brix": 12.3,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-29",
+    "village": "Konnur",
+    "plot": "P-850",
+    "farmer": "F850",
+    "tonnes": 52.6,
+    "brix": 12.2,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-29",
+    "village": "Ghataprabha",
+    "plot": "P-004",
+    "farmer": "F004",
+    "tonnes": 68.5,
+    "brix": 12.1,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-29",
+    "village": "Konnur",
+    "plot": "P-798",
+    "farmer": "F798",
+    "tonnes": 114.9,
+    "brix": 12.1,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-29",
+    "village": "Mamadapur",
+    "plot": "P-038",
+    "farmer": "F038",
+    "tonnes": 140.0,
+    "brix": 12.1,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-29",
+    "village": "Kallolli",
+    "plot": "P-288",
+    "farmer": "F288",
+    "tonnes": 71.5,
+    "brix": 12.0,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-29",
+    "village": "Gokak",
+    "plot": "P-849",
+    "farmer": "F849",
+    "tonnes": 71.7,
+    "brix": 12.0,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-29",
+    "village": "Mudalagi",
+    "plot": "P-597",
+    "farmer": "F597",
+    "tonnes": 38.7,
+    "brix": 12.0,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-29",
+    "village": "Ghataprabha",
+    "plot": "P-770",
+    "farmer": "F770",
+    "tonnes": 151.9,
+    "brix": 12.0,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-29",
+    "village": "Mamadapur",
+    "plot": "P-213",
+    "farmer": "F213",
+    "tonnes": 93.3,
+    "brix": 12.0,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-29",
+    "village": "Kallolli",
+    "plot": "P-574",
+    "farmer": "F574",
+    "tonnes": 125.9,
+    "brix": 11.9,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-29",
+    "village": "Konnur",
+    "plot": "P-507",
+    "farmer": "F507",
+    "tonnes": 178.1,
+    "brix": 11.9,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-29",
+    "village": "Mamadapur",
+    "plot": "P-298",
+    "farmer": "F298",
+    "tonnes": 91.9,
+    "brix": 11.9,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-29",
+    "village": "Mudalagi",
+    "plot": "P-670",
+    "farmer": "F670",
+    "tonnes": 79.1,
+    "brix": 11.9,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-29",
+    "village": "Arabhavi",
+    "plot": "P-548",
+    "farmer": "F548",
+    "tonnes": 81.0,
+    "brix": 11.9,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-29",
+    "village": "Mudalagi",
+    "plot": "P-190",
+    "farmer": "F190",
+    "tonnes": 84.0,
+    "brix": 11.8,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-29",
+    "village": "Kallolli",
+    "plot": "P-805",
+    "farmer": "F805",
+    "tonnes": 129.3,
+    "brix": 11.7,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-29",
+    "village": "Kaujalagi",
+    "plot": "P-361",
+    "farmer": "F361",
+    "tonnes": 73.2,
+    "brix": 11.7,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-29",
+    "village": "Mamadapur",
+    "plot": "P-870",
+    "farmer": "F870",
+    "tonnes": 145.3,
+    "brix": 11.7,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-29",
+    "village": "Kallolli",
+    "plot": "P-718",
+    "farmer": "F718",
+    "tonnes": 172.1,
+    "brix": 11.6,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-29",
+    "village": "Arabhavi",
+    "plot": "P-381",
+    "farmer": "F381",
+    "tonnes": 114.7,
+    "brix": 11.6,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-29",
+    "village": "Gokak",
+    "plot": "P-564",
+    "farmer": "F564",
+    "tonnes": 137.8,
+    "brix": 11.6,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-29",
+    "village": "Konnur",
+    "plot": "P-776",
+    "farmer": "F776",
+    "tonnes": 154.7,
+    "brix": 11.5,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-29",
+    "village": "Kallolli",
+    "plot": "P-664",
+    "farmer": "F664",
+    "tonnes": 53.8,
+    "brix": 11.5,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-29",
+    "village": "Arabhavi",
+    "plot": "P-771",
+    "farmer": "F771",
+    "tonnes": 130.1,
+    "brix": 11.5,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-29",
+    "village": "Mudalagi",
+    "plot": "P-626",
+    "farmer": "F626",
+    "tonnes": 109.7,
+    "brix": 11.4,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-29",
+    "village": "Gokak",
+    "plot": "P-888",
+    "farmer": "F888",
+    "tonnes": 51.4,
+    "brix": 11.4,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-29",
+    "village": "Konnur",
+    "plot": "P-652",
+    "farmer": "F652",
+    "tonnes": 45.8,
+    "brix": 11.4,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-29",
+    "village": "Mamadapur",
+    "plot": "P-023",
+    "farmer": "F023",
+    "tonnes": 175.4,
+    "brix": 11.4,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-29",
+    "village": "Mamadapur",
+    "plot": "P-878",
+    "farmer": "F878",
+    "tonnes": 24.3,
+    "brix": 11.4,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-29",
+    "village": "Gokak",
+    "plot": "P-984",
+    "farmer": "F984",
+    "tonnes": 29.3,
+    "brix": 11.4,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-29",
+    "village": "Kallolli",
+    "plot": "P-220",
+    "farmer": "F220",
+    "tonnes": 126.4,
+    "brix": 11.4,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-29",
+    "village": "Mamadapur",
+    "plot": "P-944",
+    "farmer": "F944",
+    "tonnes": 56.0,
+    "brix": 11.3,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-29",
+    "village": "Ghataprabha",
+    "plot": "P-962",
+    "farmer": "F962",
+    "tonnes": 157.7,
+    "brix": 11.3,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-29",
+    "village": "Ghataprabha",
+    "plot": "P-601",
+    "farmer": "F601",
+    "tonnes": 35.9,
+    "brix": 11.3,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-30",
+    "village": "Ghataprabha",
+    "plot": "P-427",
+    "farmer": "F427",
+    "tonnes": 81.6,
+    "brix": 11.3,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-30",
+    "village": "Konnur",
+    "plot": "P-823",
+    "farmer": "F823",
+    "tonnes": 146.5,
+    "brix": 11.3,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-30",
+    "village": "Ghataprabha",
+    "plot": "P-649",
+    "farmer": "F649",
+    "tonnes": 102.6,
+    "brix": 11.3,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-30",
+    "village": "Kaujalagi",
+    "plot": "P-108",
+    "farmer": "F108",
+    "tonnes": 24.7,
+    "brix": 11.3,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-30",
+    "village": "Mamadapur",
+    "plot": "P-035",
+    "farmer": "F035",
+    "tonnes": 32.9,
+    "brix": 11.3,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-30",
+    "village": "Mudalagi",
+    "plot": "P-980",
+    "farmer": "F980",
+    "tonnes": 40.0,
+    "brix": 11.2,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-30",
+    "village": "Kallolli",
+    "plot": "P-253",
+    "farmer": "F253",
+    "tonnes": 153.1,
+    "brix": 11.2,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-30",
+    "village": "Konnur",
+    "plot": "P-311",
+    "farmer": "F311",
+    "tonnes": 51.8,
+    "brix": 11.2,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-30",
+    "village": "Arabhavi",
+    "plot": "P-456",
+    "farmer": "F456",
+    "tonnes": 136.9,
+    "brix": 11.2,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-30",
+    "village": "Mudalagi",
+    "plot": "P-581",
+    "farmer": "F581",
+    "tonnes": 159.9,
+    "brix": 11.2,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-30",
+    "village": "Mamadapur",
+    "plot": "P-029",
+    "farmer": "F029",
+    "tonnes": 33.3,
+    "brix": 11.2,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-30",
+    "village": "Arabhavi",
+    "plot": "P-180",
+    "farmer": "F180",
+    "tonnes": 18.6,
+    "brix": 11.2,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-30",
+    "village": "Ghataprabha",
+    "plot": "P-165",
+    "farmer": "F165",
+    "tonnes": 12.2,
+    "brix": 11.2,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-30",
+    "village": "Kallolli",
+    "plot": "P-857",
+    "farmer": "F857",
+    "tonnes": 37.0,
+    "brix": 11.1,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-30",
+    "village": "Kaujalagi",
+    "plot": "P-721",
+    "farmer": "F721",
+    "tonnes": 34.0,
+    "brix": 11.1,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-30",
+    "village": "Konnur",
+    "plot": "P-907",
+    "farmer": "F907",
+    "tonnes": 96.5,
+    "brix": 11.1,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-30",
+    "village": "Mudalagi",
+    "plot": "P-909",
+    "farmer": "F909",
+    "tonnes": 30.4,
+    "brix": 11.1,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-30",
+    "village": "Mamadapur",
+    "plot": "P-903",
+    "farmer": "F903",
+    "tonnes": 40.9,
+    "brix": 11.1,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-30",
+    "village": "Kaujalagi",
+    "plot": "P-508",
+    "farmer": "F508",
+    "tonnes": 52.6,
+    "brix": 11.0,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-30",
+    "village": "Arabhavi",
+    "plot": "P-643",
+    "farmer": "F643",
+    "tonnes": 185.8,
+    "brix": 11.0,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-30",
+    "village": "Mamadapur",
+    "plot": "P-167",
+    "farmer": "F167",
+    "tonnes": 61.9,
+    "brix": 11.0,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-30",
+    "village": "Mudalagi",
+    "plot": "P-049",
+    "farmer": "F049",
+    "tonnes": 172.1,
+    "brix": 11.0,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-30",
+    "village": "Mudalagi",
+    "plot": "P-209",
+    "farmer": "F209",
+    "tonnes": 149.5,
+    "brix": 11.0,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-30",
+    "village": "Mamadapur",
+    "plot": "P-312",
+    "farmer": "F312",
+    "tonnes": 158.3,
+    "brix": 11.0,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-30",
+    "village": "Kallolli",
+    "plot": "P-618",
+    "farmer": "F618",
+    "tonnes": 59.0,
+    "brix": 10.9,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-30",
+    "village": "Kallolli",
+    "plot": "P-233",
+    "farmer": "F233",
+    "tonnes": 58.4,
+    "brix": 10.9,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-30",
+    "village": "Kallolli",
+    "plot": "P-423",
+    "farmer": "F423",
+    "tonnes": 43.1,
+    "brix": 10.9,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-30",
+    "village": "Arabhavi",
+    "plot": "P-155",
+    "farmer": "F155",
+    "tonnes": 123.8,
+    "brix": 10.9,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-30",
+    "village": "Ghataprabha",
+    "plot": "P-150",
+    "farmer": "F150",
+    "tonnes": 70.5,
+    "brix": 10.9,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-30",
+    "village": "Kaujalagi",
+    "plot": "P-064",
+    "farmer": "F064",
+    "tonnes": 19.3,
+    "brix": 10.9,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-30",
+    "village": "Kaujalagi",
+    "plot": "P-255",
+    "farmer": "F255",
+    "tonnes": 149.9,
+    "brix": 10.9,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-30",
+    "village": "Gokak",
+    "plot": "P-630",
+    "farmer": "F630",
+    "tonnes": 59.4,
+    "brix": 10.9,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-30",
+    "village": "Kallolli",
+    "plot": "P-104",
+    "farmer": "F104",
+    "tonnes": 107.4,
+    "brix": 10.8,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-30",
+    "village": "Arabhavi",
+    "plot": "P-316",
+    "farmer": "F316",
+    "tonnes": 24.8,
+    "brix": 10.8,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-30",
+    "village": "Mudalagi",
+    "plot": "P-336",
+    "farmer": "F336",
+    "tonnes": 40.2,
+    "brix": 10.8,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-30",
+    "village": "Ghataprabha",
+    "plot": "P-082",
+    "farmer": "F082",
+    "tonnes": 116.8,
+    "brix": 10.8,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-30",
+    "village": "Mudalagi",
+    "plot": "P-409",
+    "farmer": "F409",
+    "tonnes": 80.6,
+    "brix": 10.8,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-30",
+    "village": "Ghataprabha",
+    "plot": "P-269",
+    "farmer": "F269",
+    "tonnes": 61.8,
+    "brix": 10.8,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-30",
+    "village": "Gokak",
+    "plot": "P-262",
+    "farmer": "F262",
+    "tonnes": 32.8,
+    "brix": 10.8,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-30",
+    "village": "Arabhavi",
+    "plot": "P-432",
+    "farmer": "F432",
+    "tonnes": 18.7,
+    "brix": 10.8,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-30",
+    "village": "Kallolli",
+    "plot": "P-046",
+    "farmer": "F046",
+    "tonnes": 19.7,
+    "brix": 10.8,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-30",
+    "village": "Ghataprabha",
+    "plot": "P-714",
+    "farmer": "F714",
+    "tonnes": 38.3,
+    "brix": 10.8,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-30",
+    "village": "Kallolli",
+    "plot": "P-680",
+    "farmer": "F680",
+    "tonnes": 88.7,
+    "brix": 10.7,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-30",
+    "village": "Kaujalagi",
+    "plot": "P-515",
+    "farmer": "F515",
+    "tonnes": 32.3,
+    "brix": 10.7,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-30",
+    "village": "Arabhavi",
+    "plot": "P-868",
+    "farmer": "F868",
+    "tonnes": 45.9,
+    "brix": 10.7,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-30",
+    "village": "Ghataprabha",
+    "plot": "P-610",
+    "farmer": "F610",
+    "tonnes": 33.4,
+    "brix": 10.7,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-30",
+    "village": "Kaujalagi",
+    "plot": "P-474",
+    "farmer": "F474",
+    "tonnes": 88.6,
+    "brix": 10.7,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-30",
+    "village": "Kallolli",
+    "plot": "P-168",
+    "farmer": "F168",
+    "tonnes": 52.9,
+    "brix": 10.7,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-30",
+    "village": "Konnur",
+    "plot": "P-151",
+    "farmer": "F151",
+    "tonnes": 22.3,
+    "brix": 10.7,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-30",
+    "village": "Arabhavi",
+    "plot": "P-034",
+    "farmer": "F034",
+    "tonnes": 18.7,
+    "brix": 10.7,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-30",
+    "village": "Kallolli",
+    "plot": "P-777",
+    "farmer": "F777",
+    "tonnes": 127.6,
+    "brix": 10.7,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-30",
+    "village": "Mudalagi",
+    "plot": "P-044",
+    "farmer": "F044",
+    "tonnes": 31.7,
+    "brix": 10.7,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-30",
+    "village": "Mudalagi",
+    "plot": "P-450",
+    "farmer": "F450",
+    "tonnes": 69.4,
+    "brix": 10.7,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-30",
+    "village": "Konnur",
+    "plot": "P-717",
+    "farmer": "F717",
+    "tonnes": 58.4,
+    "brix": 10.7,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-30",
+    "village": "Konnur",
+    "plot": "P-584",
+    "farmer": "F584",
+    "tonnes": 70.5,
+    "brix": 10.6,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-30",
+    "village": "Konnur",
+    "plot": "P-719",
+    "farmer": "F719",
+    "tonnes": 96.8,
+    "brix": 10.6,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-30",
+    "village": "Arabhavi",
+    "plot": "P-244",
+    "farmer": "F244",
+    "tonnes": 63.7,
+    "brix": 10.6,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-30",
+    "village": "Kaujalagi",
+    "plot": "P-445",
+    "farmer": "F445",
+    "tonnes": 21.3,
+    "brix": 10.6,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-30",
+    "village": "Arabhavi",
+    "plot": "P-816",
+    "farmer": "F816",
+    "tonnes": 66.7,
+    "brix": 10.6,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-30",
+    "village": "Kaujalagi",
+    "plot": "P-339",
+    "farmer": "F339",
+    "tonnes": 50.7,
+    "brix": 10.6,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-30",
+    "village": "Mudalagi",
+    "plot": "P-090",
+    "farmer": "F090",
+    "tonnes": 29.7,
+    "brix": 10.6,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-30",
+    "village": "Mamadapur",
+    "plot": "P-261",
+    "farmer": "F261",
+    "tonnes": 52.5,
+    "brix": 10.6,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-30",
+    "village": "Kallolli",
+    "plot": "P-810",
+    "farmer": "F810",
+    "tonnes": 25.1,
+    "brix": 10.5,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-30",
+    "village": "Gokak",
+    "plot": "P-623",
+    "farmer": "F623",
+    "tonnes": 87.8,
+    "brix": 10.5,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-30",
+    "village": "Mamadapur",
+    "plot": "P-031",
+    "farmer": "F031",
+    "tonnes": 173.4,
+    "brix": 10.5,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-30",
+    "village": "Arabhavi",
+    "plot": "P-931",
+    "farmer": "F931",
+    "tonnes": 134.0,
+    "brix": 10.5,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-30",
+    "village": "Kaujalagi",
+    "plot": "P-366",
+    "farmer": "F366",
+    "tonnes": 49.9,
+    "brix": 10.5,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-30",
+    "village": "Kallolli",
+    "plot": "P-438",
+    "farmer": "F438",
+    "tonnes": 121.0,
+    "brix": 10.5,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-30",
+    "village": "Konnur",
+    "plot": "P-644",
+    "farmer": "F644",
+    "tonnes": 20.6,
+    "brix": 10.5,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-30",
+    "village": "Ghataprabha",
+    "plot": "P-525",
+    "farmer": "F525",
+    "tonnes": 40.6,
+    "brix": 10.5,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-31",
+    "village": "Arabhavi",
+    "plot": "P-668",
+    "farmer": "F668",
+    "tonnes": 131.4,
+    "brix": 10.5,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-31",
+    "village": "Mamadapur",
+    "plot": "P-506",
+    "farmer": "F506",
+    "tonnes": 25.6,
+    "brix": 10.5,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-31",
+    "village": "Ghataprabha",
+    "plot": "P-020",
+    "farmer": "F020",
+    "tonnes": 120.2,
+    "brix": 10.5,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-31",
+    "village": "Arabhavi",
+    "plot": "P-306",
+    "farmer": "F306",
+    "tonnes": 65.9,
+    "brix": 10.5,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-31",
+    "village": "Mamadapur",
+    "plot": "P-513",
+    "farmer": "F513",
+    "tonnes": 133.9,
+    "brix": 10.4,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-31",
+    "village": "Ghataprabha",
+    "plot": "P-675",
+    "farmer": "F675",
+    "tonnes": 106.9,
+    "brix": 10.4,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-31",
+    "village": "Kallolli",
+    "plot": "P-379",
+    "farmer": "F379",
+    "tonnes": 132.2,
+    "brix": 10.4,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-31",
+    "village": "Arabhavi",
+    "plot": "P-073",
+    "farmer": "F073",
+    "tonnes": 106.6,
+    "brix": 10.3,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-31",
+    "village": "Arabhavi",
+    "plot": "P-141",
+    "farmer": "F141",
+    "tonnes": 72.1,
+    "brix": 10.3,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-31",
+    "village": "Gokak",
+    "plot": "P-454",
+    "farmer": "F454",
+    "tonnes": 186.6,
+    "brix": 10.3,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-31",
+    "village": "Mudalagi",
+    "plot": "P-334",
+    "farmer": "F334",
+    "tonnes": 83.3,
+    "brix": 10.3,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-31",
+    "village": "Arabhavi",
+    "plot": "P-990",
+    "farmer": "F990",
+    "tonnes": 42.9,
+    "brix": 10.2,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-31",
+    "village": "Gokak",
+    "plot": "P-582",
+    "farmer": "F582",
+    "tonnes": 71.5,
+    "brix": 10.2,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-31",
+    "village": "Gokak",
+    "plot": "P-380",
+    "farmer": "F380",
+    "tonnes": 68.0,
+    "brix": 10.2,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-31",
+    "village": "Mamadapur",
+    "plot": "P-457",
+    "farmer": "F457",
+    "tonnes": 152.9,
+    "brix": 10.2,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-31",
+    "village": "Ghataprabha",
+    "plot": "P-470",
+    "farmer": "F470",
+    "tonnes": 29.5,
+    "brix": 10.2,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-31",
+    "village": "Kallolli",
+    "plot": "P-098",
+    "farmer": "F098",
+    "tonnes": 83.1,
+    "brix": 10.2,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-31",
+    "village": "Gokak",
+    "plot": "P-363",
+    "farmer": "F363",
+    "tonnes": 60.4,
+    "brix": 10.1,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-31",
+    "village": "Mamadapur",
+    "plot": "P-802",
+    "farmer": "F802",
+    "tonnes": 85.1,
+    "brix": 10.1,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-31",
+    "village": "Kallolli",
+    "plot": "P-396",
+    "farmer": "F396",
+    "tonnes": 120.2,
+    "brix": 10.1,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-31",
+    "village": "Ghataprabha",
+    "plot": "P-797",
+    "farmer": "F797",
+    "tonnes": 62.8,
+    "brix": 10.1,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-31",
+    "village": "Ghataprabha",
+    "plot": "P-547",
+    "farmer": "F547",
+    "tonnes": 77.0,
+    "brix": 10.1,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-31",
+    "village": "Kallolli",
+    "plot": "P-283",
+    "farmer": "F283",
+    "tonnes": 38.6,
+    "brix": 10.1,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-31",
+    "village": "Mudalagi",
+    "plot": "P-602",
+    "farmer": "F602",
+    "tonnes": 154.5,
+    "brix": 10.0,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-31",
+    "village": "Kaujalagi",
+    "plot": "P-026",
+    "farmer": "F026",
+    "tonnes": 100.7,
+    "brix": 10.0,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-31",
+    "village": "Kaujalagi",
+    "plot": "P-293",
+    "farmer": "F293",
+    "tonnes": 16.7,
+    "brix": 10.0,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-31",
+    "village": "Mudalagi",
+    "plot": "P-397",
+    "farmer": "F397",
+    "tonnes": 42.6,
+    "brix": 10.0,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-31",
+    "village": "Kallolli",
+    "plot": "P-069",
+    "farmer": "F069",
+    "tonnes": 45.3,
+    "brix": 10.0,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-31",
+    "village": "Gokak",
+    "plot": "P-973",
+    "farmer": "F973",
+    "tonnes": 84.6,
+    "brix": 10.0,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-31",
+    "village": "Gokak",
+    "plot": "P-920",
+    "farmer": "F920",
+    "tonnes": 115.5,
+    "brix": 10.0,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-31",
+    "village": "Mudalagi",
+    "plot": "P-592",
+    "farmer": "F592",
+    "tonnes": 73.5,
+    "brix": 10.0,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-31",
+    "village": "Konnur",
+    "plot": "P-398",
+    "farmer": "F398",
+    "tonnes": 123.1,
+    "brix": 10.0,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-31",
+    "village": "Kaujalagi",
+    "plot": "P-251",
+    "farmer": "F251",
+    "tonnes": 141.3,
+    "brix": 9.9,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-31",
+    "village": "Kaujalagi",
+    "plot": "P-043",
+    "farmer": "F043",
+    "tonnes": 189.8,
+    "brix": 9.9,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-31",
+    "village": "Mamadapur",
+    "plot": "P-182",
+    "farmer": "F182",
+    "tonnes": 59.4,
+    "brix": 9.9,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-31",
+    "village": "Mamadapur",
+    "plot": "P-439",
+    "farmer": "F439",
+    "tonnes": 51.5,
+    "brix": 9.9,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-31",
+    "village": "Mamadapur",
+    "plot": "P-752",
+    "farmer": "F752",
+    "tonnes": 142.6,
+    "brix": 9.9,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-31",
+    "village": "Mamadapur",
+    "plot": "P-241",
+    "farmer": "F241",
+    "tonnes": 87.1,
+    "brix": 9.9,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-31",
+    "village": "Gokak",
+    "plot": "P-692",
+    "farmer": "F692",
+    "tonnes": 40.6,
+    "brix": 9.9,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-31",
+    "village": "Kallolli",
+    "plot": "P-365",
+    "farmer": "F365",
+    "tonnes": 136.5,
+    "brix": 9.9,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-31",
+    "village": "Konnur",
+    "plot": "P-788",
+    "farmer": "F788",
+    "tonnes": 174.7,
+    "brix": 9.9,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-31",
+    "village": "Ghataprabha",
+    "plot": "P-775",
+    "farmer": "F775",
+    "tonnes": 139.4,
+    "brix": 9.8,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-31",
+    "village": "Mudalagi",
+    "plot": "P-210",
+    "farmer": "F210",
+    "tonnes": 62.2,
+    "brix": 9.8,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-31",
+    "village": "Mudalagi",
+    "plot": "P-247",
+    "farmer": "F247",
+    "tonnes": 26.2,
+    "brix": 9.8,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-31",
+    "village": "Konnur",
+    "plot": "P-908",
+    "farmer": "F908",
+    "tonnes": 68.6,
+    "brix": 9.8,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-31",
+    "village": "Arabhavi",
+    "plot": "P-372",
+    "farmer": "F372",
+    "tonnes": 153.1,
+    "brix": 9.8,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-31",
+    "village": "Ghataprabha",
+    "plot": "P-386",
+    "farmer": "F386",
+    "tonnes": 20.4,
+    "brix": 9.8,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-31",
+    "village": "Konnur",
+    "plot": "P-872",
+    "farmer": "F872",
+    "tonnes": 95.4,
+    "brix": 9.8,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-31",
+    "village": "Kallolli",
+    "plot": "P-304",
+    "farmer": "F304",
+    "tonnes": 194.9,
+    "brix": 9.7,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-31",
+    "village": "Mamadapur",
+    "plot": "P-880",
+    "farmer": "F880",
+    "tonnes": 27.0,
+    "brix": 9.7,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-31",
+    "village": "Konnur",
+    "plot": "P-646",
+    "farmer": "F646",
+    "tonnes": 44.9,
+    "brix": 9.7,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-31",
+    "village": "Mudalagi",
+    "plot": "P-050",
+    "farmer": "F050",
+    "tonnes": 99.9,
+    "brix": 9.7,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-31",
+    "village": "Konnur",
+    "plot": "P-340",
+    "farmer": "F340",
+    "tonnes": 21.5,
+    "brix": 9.6,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-31",
+    "village": "Arabhavi",
+    "plot": "P-636",
+    "farmer": "F636",
+    "tonnes": 83.8,
+    "brix": 9.6,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-31",
+    "village": "Kallolli",
+    "plot": "P-863",
+    "farmer": "F863",
+    "tonnes": 33.6,
+    "brix": 9.6,
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-31",
+    "village": "Arabhavi",
+    "plot": "P-463",
+    "farmer": "F463",
+    "tonnes": 81.8,
+    "brix": 9.6,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-01",
+    "village": "Kaujalagi",
+    "plot": "P-402",
+    "farmer": "F402",
+    "tonnes": 146.7,
+    "brix": 9.6,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-01",
+    "village": "Mamadapur",
+    "plot": "P-760",
+    "farmer": "F760",
+    "tonnes": 114.6,
+    "brix": 9.6,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-01",
+    "village": "Kallolli",
+    "plot": "P-766",
+    "farmer": "F766",
+    "tonnes": 16.9,
+    "brix": 9.6,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-01",
+    "village": "Ghataprabha",
+    "plot": "P-079",
+    "farmer": "F079",
+    "tonnes": 88.4,
+    "brix": 9.6,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-01",
+    "village": "Ghataprabha",
+    "plot": "P-121",
+    "farmer": "F121",
+    "tonnes": 148.3,
+    "brix": 9.6,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-01",
+    "village": "Kallolli",
+    "plot": "P-617",
+    "farmer": "F617",
+    "tonnes": 99.9,
+    "brix": 9.6,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-01",
+    "village": "Arabhavi",
+    "plot": "P-133",
+    "farmer": "F133",
+    "tonnes": 127.3,
+    "brix": 9.5,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-01",
+    "village": "Kallolli",
+    "plot": "P-930",
+    "farmer": "F930",
+    "tonnes": 19.6,
+    "brix": 9.5,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-01",
+    "village": "Mamadapur",
+    "plot": "P-535",
+    "farmer": "F535",
+    "tonnes": 55.9,
+    "brix": 9.5,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-01",
+    "village": "Arabhavi",
+    "plot": "P-060",
+    "farmer": "F060",
+    "tonnes": 33.9,
+    "brix": 9.5,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-01",
+    "village": "Kallolli",
+    "plot": "P-882",
+    "farmer": "F882",
+    "tonnes": 54.3,
+    "brix": 9.5,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-01",
+    "village": "Kaujalagi",
+    "plot": "P-877",
+    "farmer": "F877",
+    "tonnes": 28.5,
+    "brix": 9.5,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-01",
+    "village": "Kaujalagi",
+    "plot": "P-317",
+    "farmer": "F317",
+    "tonnes": 74.8,
+    "brix": 9.5,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-01",
+    "village": "Konnur",
+    "plot": "P-412",
+    "farmer": "F412",
+    "tonnes": 153.0,
+    "brix": 9.5,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-01",
+    "village": "Gokak",
+    "plot": "P-052",
+    "farmer": "F052",
+    "tonnes": 66.6,
+    "brix": 9.5,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-01",
+    "village": "Mamadapur",
+    "plot": "P-157",
+    "farmer": "F157",
+    "tonnes": 153.0,
+    "brix": 9.5,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-01",
+    "village": "Kallolli",
+    "plot": "P-391",
+    "farmer": "F391",
+    "tonnes": 26.8,
+    "brix": 9.5,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-01",
+    "village": "Mamadapur",
+    "plot": "P-084",
+    "farmer": "F084",
+    "tonnes": 184.3,
+    "brix": 9.5,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-01",
+    "village": "Kaujalagi",
+    "plot": "P-818",
+    "farmer": "F818",
+    "tonnes": 71.5,
+    "brix": 9.5,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-01",
+    "village": "Ghataprabha",
+    "plot": "P-607",
+    "farmer": "F607",
+    "tonnes": 28.6,
+    "brix": 9.4,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-01",
+    "village": "Gokak",
+    "plot": "P-116",
+    "farmer": "F116",
+    "tonnes": 124.2,
+    "brix": 9.4,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-01",
+    "village": "Gokak",
+    "plot": "P-001",
+    "farmer": "F001",
+    "tonnes": 56.0,
+    "brix": 9.4,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-01",
+    "village": "Kallolli",
+    "plot": "P-701",
+    "farmer": "F701",
+    "tonnes": 24.9,
+    "brix": 9.4,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-01",
+    "village": "Mamadapur",
+    "plot": "P-811",
+    "farmer": "F811",
+    "tonnes": 51.4,
+    "brix": 9.4,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-01",
+    "village": "Gokak",
+    "plot": "P-234",
+    "farmer": "F234",
+    "tonnes": 100.7,
+    "brix": 9.4,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-01",
+    "village": "Mudalagi",
+    "plot": "P-284",
+    "farmer": "F284",
+    "tonnes": 70.2,
+    "brix": 9.4,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-01",
+    "village": "Ghataprabha",
+    "plot": "P-763",
+    "farmer": "F763",
+    "tonnes": 61.9,
+    "brix": 9.4,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-01",
+    "village": "Mudalagi",
+    "plot": "P-125",
+    "farmer": "F125",
+    "tonnes": 49.8,
+    "brix": 9.4,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-01",
+    "village": "Ghataprabha",
+    "plot": "P-118",
+    "farmer": "F118",
+    "tonnes": 58.1,
+    "brix": 9.4,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-01",
+    "village": "Mamadapur",
+    "plot": "P-976",
+    "farmer": "F976",
+    "tonnes": 149.2,
+    "brix": 9.4,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-01",
+    "village": "Arabhavi",
+    "plot": "P-568",
+    "farmer": "F568",
+    "tonnes": 129.1,
+    "brix": 9.3,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-01",
+    "village": "Kallolli",
+    "plot": "P-851",
+    "farmer": "F851",
+    "tonnes": 163.2,
+    "brix": 9.3,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-01",
+    "village": "Konnur",
+    "plot": "P-137",
+    "farmer": "F137",
+    "tonnes": 91.5,
+    "brix": 9.3,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-01",
+    "village": "Ghataprabha",
+    "plot": "P-015",
+    "farmer": "F015",
+    "tonnes": 120.0,
+    "brix": 9.3,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-01",
+    "village": "Kaujalagi",
+    "plot": "P-201",
+    "farmer": "F201",
+    "tonnes": 109.8,
+    "brix": 9.3,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-01",
+    "village": "Gokak",
+    "plot": "P-985",
+    "farmer": "F985",
+    "tonnes": 19.9,
+    "brix": 9.2,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-01",
+    "village": "Mamadapur",
+    "plot": "P-094",
+    "farmer": "F094",
+    "tonnes": 14.9,
+    "brix": 9.2,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-01",
+    "village": "Gokak",
+    "plot": "P-996",
+    "farmer": "F996",
+    "tonnes": 129.5,
+    "brix": 9.2,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-01",
+    "village": "Ghataprabha",
+    "plot": "P-362",
+    "farmer": "F362",
+    "tonnes": 121.2,
+    "brix": 9.2,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-01",
+    "village": "Mudalagi",
+    "plot": "P-532",
+    "farmer": "F532",
+    "tonnes": 83.6,
+    "brix": 9.2,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-01",
+    "village": "Arabhavi",
+    "plot": "P-175",
+    "farmer": "F175",
+    "tonnes": 143.7,
+    "brix": 9.2,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-01",
+    "village": "Mamadapur",
+    "plot": "P-556",
+    "farmer": "F556",
+    "tonnes": 59.0,
+    "brix": 9.2,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-01",
+    "village": "Ghataprabha",
+    "plot": "P-350",
+    "farmer": "F350",
+    "tonnes": 146.6,
+    "brix": 9.2,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-01",
+    "village": "Konnur",
+    "plot": "P-162",
+    "farmer": "F162",
+    "tonnes": 76.4,
+    "brix": 9.2,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-01",
+    "village": "Ghataprabha",
+    "plot": "P-100",
+    "farmer": "F100",
+    "tonnes": 23.5,
+    "brix": 9.1,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-01",
+    "village": "Ghataprabha",
+    "plot": "P-982",
+    "farmer": "F982",
+    "tonnes": 106.1,
+    "brix": 9.1,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-01",
+    "village": "Kallolli",
+    "plot": "P-299",
+    "farmer": "F299",
+    "tonnes": 35.2,
+    "brix": 9.1,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-01",
+    "village": "Ghataprabha",
+    "plot": "P-058",
+    "farmer": "F058",
+    "tonnes": 86.6,
+    "brix": 9.1,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-01",
+    "village": "Arabhavi",
+    "plot": "P-536",
+    "farmer": "F536",
+    "tonnes": 42.1,
+    "brix": 9.1,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-01",
+    "village": "Gokak",
+    "plot": "P-749",
+    "farmer": "F749",
+    "tonnes": 126.3,
+    "brix": 9.1,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-01",
+    "village": "Arabhavi",
+    "plot": "P-831",
+    "farmer": "F831",
+    "tonnes": 88.9,
+    "brix": 9.1,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-01",
+    "village": "Konnur",
+    "plot": "P-160",
+    "farmer": "F160",
+    "tonnes": 59.6,
+    "brix": 9.1,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-01",
+    "village": "Ghataprabha",
+    "plot": "P-700",
+    "farmer": "F700",
+    "tonnes": 183.6,
+    "brix": 9.1,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-01",
+    "village": "Mamadapur",
+    "plot": "P-087",
+    "farmer": "F087",
+    "tonnes": 100.2,
+    "brix": 9.1,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-01",
+    "village": "Konnur",
+    "plot": "P-048",
+    "farmer": "F048",
+    "tonnes": 132.2,
+    "brix": 9.1,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-01",
+    "village": "Ghataprabha",
+    "plot": "P-578",
+    "farmer": "F578",
+    "tonnes": 45.6,
+    "brix": 9.0,
+    "status": "scheduled"
+  },
+  {
+    "date": "2027-01-01",
+    "village": "Arabhavi",
+    "plot": "P-683",
+    "farmer": "F683",
+    "tonnes": 117.5,
+    "brix": 9.0,
+    "status": "scheduled"
+  }
+]

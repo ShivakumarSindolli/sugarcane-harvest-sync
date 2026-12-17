@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cane Commissioner view</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Cane Commissioner view</h1>
+  <nav><a class="tab" href="index.html">Factory desk</a></nav>
+</header>
+<main>
+  <div class="card">
+    <h2>Harvest fairness and payments (Mill A, Gokak)</h2>
+    <div id="kpis" class="kpis"></div>
+  </div>
+  <div class="grid two" style="margin-top:20px">
+    <div class="card">
+      <h2>Cane allocation across mills</h2>
+      <table class="compact"><thead><tr><th>Mill</th><th>TCD</th><th>Nearest-mill catchment</th><th>Balanced</th><th>Avg haul</th></tr></thead>
+      <tbody id="mills"></tbody></table>
+    </div>
+    <div class="card">
+      <h2>Longest waits</h2>
+      <table class="compact"><thead><tr><th>Plot</th><th>Farmer</th><th>Village</th><th>Expected cut</th><th>Total wait</th></tr></thead>
+      <tbody id="waits"></tbody></table>
+    </div>
+  </div>
+  <div class="grid two">
+    <div class="card">
+      <h2>Grievances from farmers</h2>
+      <table class="compact"><thead><tr><th>#</th><th>Date</th><th>Farmer</th><th>Type</th><th>Text</th><th>Status</th></tr></thead>
+      <tbody id="grievances"></tbody></table>
+    </div>
+    <div class="card">
+      <h2>Audit log of schedule changes</h2>
+      <p class="muted" id="audit-counts"></p>
+      <div style="max-height:480px;overflow:auto">
+      <table class="compact"><thead><tr><th>Time</th><th>Kind</th><th>Plot</th><th>From</th><th>To</th><th>Reason</th></tr></thead>
+      <tbody id="audit"></tbody></table></div>
+    </div>
+  </div>
+</main>
+<script src="config.js"></script>
+<script src="regulator.js"></script>
+</body>
+</html>

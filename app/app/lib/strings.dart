@@ -1,0 +1,106 @@
+const lg = {'en': 'EN', 'hi': 'हि', 'kn': 'ಕ'};
+
+const _m = <String, Map<String, String>>{
+  'title': {'en': 'My plots', 'hi': 'मेरे खेत', 'kn': 'ನನ್ನ ಹೊಲಗಳು'},
+  'plot': {'en': 'Plot', 'hi': 'प्लॉट', 'kn': 'ಪ್ಲಾಟ್'},
+  'acres_ha': {'en': 'ha', 'hi': 'हेक्टेयर', 'kn': 'ಹೆಕ್ಟೇರ್'},
+  'stage': {'en': 'Harvest stage', 'hi': 'कटाई की अवस्था', 'kn': 'ಕಟಾವಿನ ಹಂತ'},
+  'Not ready': {'en': 'Not ready', 'hi': 'तैयार नहीं', 'kn': 'ಸಿದ್ಧವಿಲ್ಲ'},
+  'Approaching': {'en': 'Approaching', 'hi': 'तैयार होने वाला', 'kn': 'ಸಿದ್ಧವಾಗುತ್ತಿದೆ'},
+  'Ready': {'en': 'Ready', 'hi': 'तैयार', 'kn': 'ಸಿದ್ಧ'},
+  'Over-mature': {'en': 'Over-mature', 'hi': 'अधिक पका', 'kn': 'ಅತಿ ಪಕ್ವ'},
+  'msg_Not ready': {
+    'en': 'Your cane is still growing. Ready in about {days} days.',
+    'hi': 'आपका गन्ना अभी बढ़ रहा है। लगभग {days} दिन में तैयार।',
+    'kn': 'ನಿಮ್ಮ ಕಬ್ಬು ಇನ್ನೂ ಬೆಳೆಯುತ್ತಿದೆ. ಸುಮಾರು {days} ದಿನಗಳಲ್ಲಿ ಸಿದ್ಧ.',
+  },
+  'msg_Approaching': {
+    'en': 'Almost ready. Expect a harvest date in about {days} days.',
+    'hi': 'लगभग तैयार। करीब {days} दिन में कटाई की तारीख आएगी।',
+    'kn': 'ಬಹುತೇಕ ಸಿದ್ಧ. ಸುಮಾರು {days} ದಿನಗಳಲ್ಲಿ ಕಟಾವು ದಿನಾಂಕ ಬರುತ್ತದೆ.',
+  },
+  'msg_Ready': {
+    'en': 'Your cane is ready to harvest.',
+    'hi': 'आपका गन्ना कटाई के लिए तैयार है।',
+    'kn': 'ನಿಮ್ಮ ಕಬ್ಬು ಕಟಾವಿಗೆ ಸಿದ್ಧವಾಗಿದೆ.',
+  },
+  'msg_Over-mature': {
+    'en': 'Harvest soon. Sugar content is starting to drop.',
+    'hi': 'जल्दी कटाई करें। चीनी की मात्रा घटने लगी है।',
+    'kn': 'ಬೇಗ ಕಟಾವು ಮಾಡಿ. ಸಕ್ಕರೆ ಅಂಶ ಕಡಿಮೆಯಾಗುತ್ತಿದೆ.',
+  },
+  'proposal': {'en': 'New proposal from the factory', 'hi': 'कारखाने से नया प्रस्ताव', 'kn': 'ಕಾರ್ಖಾನೆಯಿಂದ ಹೊಸ ಪ್ರಸ್ತಾವನೆ'},
+  'proposal_text': {
+    'en': 'The factory wants to cut plot {plot} on this date.',
+    'hi': 'कारखाना इस तारीख को प्लॉट {plot} काटना चाहता है।',
+    'kn': 'ಕಾರ್ಖಾನೆ ಈ ದಿನಾಂಕದಂದು ಪ್ಲಾಟ್ {plot} ಕಟಾವು ಮಾಡಲು ಬಯಸುತ್ತದೆ.',
+  },
+  'no_proposal': {'en': 'No new proposal right now.', 'hi': 'अभी कोई नया प्रस्ताव नहीं।', 'kn': 'ಸದ್ಯಕ್ಕೆ ಹೊಸ ಪ್ರಸ್ತಾವನೆ ಇಲ್ಲ.'},
+  'accept': {'en': 'Accept', 'hi': 'स्वीकार', 'kn': 'ಒಪ್ಪಿಕೊಳ್ಳಿ'},
+  'reject': {'en': 'Reject', 'hi': 'अस्वीकार', 'kn': 'ನಿರಾಕರಿಸಿ'},
+  'accepted': {'en': 'You accepted. Thank you.', 'hi': 'आपने स्वीकार किया। धन्यवाद।', 'kn': 'ನೀವು ಒಪ್ಪಿದ್ದೀರಿ. ಧನ್ಯವಾದಗಳು.'},
+  'rejected': {
+    'en': 'You rejected. The factory will suggest another date.',
+    'hi': 'आपने अस्वीकार किया। कारखाना दूसरी तारीख सुझाएगा।',
+    'kn': 'ನೀವು ನಿರಾಕರಿಸಿದ್ದೀರಿ. ಕಾರ್ಖಾನೆ ಬೇರೆ ದಿನಾಂಕ ಸೂಚಿಸುತ್ತದೆ.',
+  },
+  'check': {'en': 'Check my crop', 'hi': 'मेरी फसल जाँचें', 'kn': 'ನನ್ನ ಬೆಳೆ ಪರೀಕ್ಷಿಸಿ'},
+  'take': {'en': 'Take or upload a photo', 'hi': 'फ़ोटो लें या अपलोड करें', 'kn': 'ಫೋಟೋ ತೆಗೆಯಿರಿ ಅಥವಾ ಅಪ್‌ಲೋಡ್ ಮಾಡಿ'},
+  'camera': {'en': 'Camera', 'hi': 'कैमरा', 'kn': 'ಕ್ಯಾಮೆರಾ'},
+  'gallery': {'en': 'Gallery', 'hi': 'गैलरी', 'kn': 'ಗ್ಯಾಲರಿ'},
+  'sending': {'en': 'Sending photo...', 'hi': 'फ़ोटो भेज रहे हैं...', 'kn': 'ಫೋಟೋ ಕಳುಹಿಸಲಾಗುತ್ತಿದೆ...'},
+  'scan_result': {
+    'en': 'Photo saved. Satellite says: {stage}.',
+    'hi': 'फ़ोटो सहेजी गई। सैटेलाइट के अनुसार: {stage}।',
+    'kn': 'ಫೋಟೋ ಉಳಿಸಲಾಗಿದೆ. ಉಪಗ್ರಹದ ಪ್ರಕಾರ: {stage}.',
+  },
+  'alerts': {'en': 'Alerts', 'hi': 'सूचनाएँ', 'kn': 'ಸೂಚನೆಗಳು'},
+  'no_alerts': {'en': 'No alerts yet.', 'hi': 'अभी कोई सूचना नहीं।', 'kn': 'ಇನ್ನೂ ಯಾವುದೇ ಸೂಚನೆ ಇಲ್ಲ.'},
+  'error': {'en': 'Could not reach the server', 'hi': 'सर्वर से संपर्क नहीं हुआ', 'kn': 'ಸರ್ವರ್ ಸಂಪರ್ಕ ಆಗಲಿಲ್ಲ'},
+  'retry': {'en': 'Try again', 'hi': 'फिर कोशिश करें', 'kn': 'ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ'},
+  'settings': {'en': 'Settings', 'hi': 'सेटिंग्स', 'kn': 'ಸೆಟ್ಟಿಂಗ್‌ಗಳು'},
+  'server': {'en': 'Server address', 'hi': 'सर्वर पता', 'kn': 'ಸರ್ವರ್ ವಿಳಾಸ'},
+  'farmer_id': {'en': 'Farmer ID (blank = demo)', 'hi': 'किसान आईडी (खाली = डेमो)', 'kn': 'ರೈತ ಐಡಿ (ಖಾಲಿ = ಡೆಮೊ)'},
+  'save': {'en': 'Save', 'hi': 'सहेजें', 'kn': 'ಉಳಿಸಿ'},
+  'queue': {'en': 'Harvest queue', 'hi': 'कटाई की कतार', 'kn': 'ಕಟಾವು ಸರದಿ'},
+  'queue_pos': {'en': 'You are #{pos} in the queue', 'hi': 'कतार में आपका नंबर #{pos} है', 'kn': 'ಸರದಿಯಲ್ಲಿ ನೀವು #{pos}'},
+  'queue_date': {'en': 'Expected cutting date: {date}', 'hi': 'अनुमानित कटाई तारीख: {date}', 'kn': 'ನಿರೀಕ್ಷಿತ ಕಟಾವು ದಿನಾಂಕ: {date}'},
+  'queue_date_est': {
+    'en': 'Estimated cutting date: {date}',
+    'hi': 'अनुमानित कटाई तारीख: {date}',
+    'kn': 'ಅಂದಾಜು ಕಟಾವು ದಿನಾಂಕ: {date}',
+  },
+  'queue_wait': {
+    'en': 'Wait: {days} days since ready.',
+    'hi': 'तैयार होने के बाद {days} दिन इंतज़ार।',
+    'kn': 'ಸಿದ್ಧವಾದ ನಂತರ {days} ದಿನ ಕಾಯುವಿಕೆ.',
+  },
+  'payments': {'en': 'Payments', 'hi': 'भुगतान', 'kn': 'ಪಾವತಿಗಳು'},
+  'no_payments': {'en': 'No deliveries yet.', 'hi': 'अभी कोई आपूर्ति नहीं।', 'kn': 'ಇನ್ನೂ ಯಾವುದೇ ಪೂರೈಕೆ ಇಲ್ಲ.'},
+  'pay_scheduled': {'en': 'Scheduled', 'hi': 'निर्धारित', 'kn': 'ನಿಗದಿಯಾಗಿದೆ'},
+  'pay_cut': {'en': 'Cut', 'hi': 'कटाई हुई', 'kn': 'ಕಟಾವಾಗಿದೆ'},
+  'pay_weighed': {'en': 'Weighed, not paid', 'hi': 'तौला गया, भुगतान बाकी', 'kn': 'ತೂಕವಾಗಿದೆ, ಪಾವತಿ ಬಾಕಿ'},
+  'pay_paid': {'en': 'Paid', 'hi': 'भुगतान हुआ', 'kn': 'ಪಾವತಿಯಾಗಿದೆ'},
+  'pay_days': {'en': '{days} days since cutting', 'hi': 'कटाई को {days} दिन', 'kn': 'ಕಟಾವಾಗಿ {days} ದಿನ'},
+  'pay_overdue': {'en': 'Over 14 days: payment overdue', 'hi': '14 दिन से अधिक: भुगतान बकाया', 'kn': '14 ದಿನ ಮೀರಿದೆ: ಪಾವತಿ ಬಾಕಿ'},
+  'report': {'en': 'Report a problem', 'hi': 'समस्या बताएँ', 'kn': 'ಸಮಸ್ಯೆ ತಿಳಿಸಿ'},
+  'report_hint': {'en': 'What happened?', 'hi': 'क्या हुआ?', 'kn': 'ಏನಾಯಿತು?'},
+  'report_sent': {
+    'en': 'Complaint #{id} sent.',
+    'hi': 'शिकायत #{id} भेजी गई।',
+    'kn': 'ದೂರು #{id} ಕಳುಹಿಸಲಾಗಿದೆ.',
+  },
+  'cat_delay': {'en': 'Harvest delay', 'hi': 'कटाई में देरी', 'kn': 'ಕಟಾವು ವಿಳಂಬ'},
+  'cat_payment': {'en': 'Payment', 'hi': 'भुगतान', 'kn': 'ಪಾವತಿ'},
+  'cat_weighment': {'en': 'Weighment', 'hi': 'तौल', 'kn': 'ತೂಕ'},
+  'cat_gang': {'en': 'Harvest gang', 'hi': 'कटाई दल', 'kn': 'ಕಟಾವು ತಂಡ'},
+  'cat_other': {'en': 'Other', 'hi': 'अन्य', 'kn': 'ಇತರೆ'},
+  'cancel': {'en': 'Cancel', 'hi': 'रद्द करें', 'kn': 'ರದ್ದು'},
+  'send': {'en': 'Send', 'hi': 'भेजें', 'kn': 'ಕಳುಹಿಸಿ'},
+};
+
+String t(String k, String l, [Map<String, Object?> a = const {}]) {
+  var s = _m[k]?[l] ?? _m[k]?['en'] ?? k;
+  a.forEach((k1, v1) => s = s.replaceAll('{$k1}', '$v1'));
+  return s;
+}

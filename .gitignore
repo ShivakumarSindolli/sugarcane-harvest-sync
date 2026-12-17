@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+app/backend/cane.db
+app/backend/uploads/
+.ipynb_checkpoints/

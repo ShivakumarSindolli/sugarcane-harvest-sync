@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cane harvest desk</title>
+<link rel="stylesheet" href="vendor/leaflet/leaflet.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Cane harvest desk</h1>
+  <nav>
+    <button class="tab active" data-tab="map">Map</button>
+    <button class="tab" data-tab="calendar">Calendar</button>
+    <button class="tab" data-tab="farmers">Farmers</button>
+    <button class="tab" data-tab="impact">Impact</button>
+    <button class="tab" data-tab="gangs">Gangs</button>
+    <a class="tab" href="regulator.html">Regulator view</a>
+  </nav>
+</header>
+
+<main>
+  <section id="map" class="page active">
+    <div class="grid">
+      <div class="card map-card">
+        <h2>Detected fields and registered cane farms</h2>
+        <div id="leaflet"></div>
+        <div class="legend">
+          <span><i class="outline"></i>Detected field (not registered)</span>
+          <span><i style="background:#c5d3e6"></i>Not ready</span>
+          <span><i style="background:#f0c04a"></i>Approaching</span>
+          <span><i style="background:#1f7a4c"></i>Ready</span>
+          <span><i style="background:#5c2f1a"></i>Over-mature</span>
+        </div>
+      </div>
+      <div class="card" id="detail">
+        <h2>Plot details</h2>
+      </div>
+    </div>
+    <div class="grid">
+      <div class="card">
+        <h2>15-day harvest plan</h2>
+        <div id="chart"></div>
+      </div>
+      <div class="card">
+        <h2>Replies so far</h2>
+        <div class="chips">
+          <span class="chip ok">Accepted <b id="n-accepted">0</b></span>
+          <span class="chip no">Rejected <b id="n-rejected">0</b></span>
+          <span class="chip wait">Waiting <b id="n-waiting">0</b></span>
+        </div>
+        <div class="actions">
+          <button id="breakdown" class="danger">Mill breakdown today</button>
+          <div class="rain">
+            <select id="rain-village" aria-label="Village"><option value="">All villages</option></select>
+            <button id="rain" class="warn">Rain pause</button>
+          </div>
+        </div>
+        <p id="breakdown-msg" class="muted"></p>
+        <h2 class="sub">Fair queue</h2>
+        <div id="fair" class="kpis small"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="calendar" class="page">
+    <div class="card">
+      <h2>Daily harvest slots</h2>
+      <table><thead><tr><th>Date</th><th>Plots</th><th>Tonnes</th><th>Capacity used</th><th>Plot ids</th></tr></thead>
+      <tbody id="cal-body"></tbody></table>
+    </div>
+  </section>
+
+  <section id="farmers" class="page">
+    <div class="card">
+      <h2>Farmers</h2>
+      <input id="search" placeholder="Search name, village or plot">
+      <label class="muted"><input type="checkbox" id="only-flags"> Only long waits or overdue payments</label>
+      <table><thead><tr><th>Farmer</th><th>Name</th><th>Village</th><th>Plot</th><th>Stage</th><th>Queue #</th>
+        <th>Expected cut</th><th>Wait</th><th>Payment</th></tr></thead>
+      <tbody id="farmer-body"></tbody></table>
+    </div>
+  </section>
+  <section id="impact" class="page">
+    <div class="card">
+      <h2>Status quo vs this plan</h2>
+      <div id="impact-kpis"></div>
+    </div>
+    <div class="grid two">
+      <div class="card"><h2>Status quo: registration order</h2><div id="chart-sq"></div></div>
+      <div class="card"><h2>This plan: maturity + fair queue</h2><div id="chart-opt"></div></div>
+    </div>
+  </section>
+
+  <section id="gangs" class="page">
+    <div class="card">
+      <h2>Harvest gangs and gate slots</h2>
+      <label class="muted">Day <select id="gang-date"></select></label>
+      <div id="gang-kpis" class="kpis"></div>
+    </div>
+    <div class="grid two">
+      <div class="card"><h2>Gate arrivals per 30-minute slot</h2><div id="chart-gate"></div></div>
+      <div class="card"><h2>SMS to gang leaders</h2><input id="gang-search" placeholder="Search gang, leader, plot"><div id="gang-sheets" class="sheets"></div></div>
+    </div>
+  </section>
+</main>
+
+<script src="vendor/leaflet/leaflet.js"></script>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
