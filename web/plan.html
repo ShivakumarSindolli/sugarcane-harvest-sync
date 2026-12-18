@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cane Sync · Plan, farmers and impact</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600;700&family=Noto+Sans+Kannada:wght@400;600&family=Noto+Sans+Devanagari:wght@400;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-pg="plan">
+<main>
+  <h1 data-t="p_plan"></h1>
+  <div class="tabs" role="tablist">
+    <button type="button" role="tab" data-v="cal" class="on" data-t="calendar"></button>
+    <button type="button" role="tab" data-v="far" data-t="farmers"></button>
+    <button type="button" role="tab" data-v="imp" data-t="impact"></button>
+  </div>
+
+  <section class="card col" id="v-fl">
+    <div class="head" style="justify-content:space-between"><h2><span data-t="fl_title"></span> · <span id="fld"></span></h2><span class="muted" data-t="fl_note"></span></div>
+    <div class="g4">
+      <div class="kt"><label class="l" for="ftr" data-t="tractors"></label><div style="display:flex;gap:8px;align-items:center"><button class="b2" type="button" id="ftr-" style="width:44px;min-height:44px;padding:0" aria-label="−">−</button><input id="ftr" type="number" min="0" style="width:80px;height:44px;text-align:center;font-size:20px;font-weight:700"><button class="b2" type="button" id="ftr+" style="width:44px;min-height:44px;padding:0" aria-label="+">+</button></div><span class="s" id="ftrc"></span></div>
+      <div class="kt"><label class="l" for="ftk" data-t="trucks"></label><div style="display:flex;gap:8px;align-items:center"><button class="b2" type="button" id="ftk-" style="width:44px;min-height:44px;padding:0" aria-label="−">−</button><input id="ftk" type="number" min="0" style="width:80px;height:44px;text-align:center;font-size:20px;font-weight:700"><button class="b2" type="button" id="ftk+" style="width:44px;min-height:44px;padding:0" aria-label="+">+</button></div><span class="s" id="ftkc"></span></div>
+      <div class="kt"><span class="l" data-t="fl_assigned"></span><span class="v" id="fas"></span><span class="s" id="fus"></span></div>
+      <div class="kt"><span class="l" data-t="fl_free"></span><span class="v" id="ffr"></span><div style="display:flex;gap:8px;align-items:center"><button class="b" type="button" id="fsv" data-t="save"></button><span class="msg" id="fmsg"></span></div></div>
+    </div>
+  </section>
+
+  <section class="card col" id="v-cal">
+    <div class="head" style="justify-content:space-between"><h2 data-t="exp_arr"></h2><span class="muted" data-t="exp_note"></span></div>
+    <div id="chart"></div>
+    <div class="scroll"><table class="t"><thead><tr><th scope="col" style="width:18%" data-t="date"></th><th scope="col" class="r" style="width:10%" data-t="farms"></th><th scope="col" class="r" style="width:16%" data-t="exp_t"></th><th scope="col" class="r" style="width:12%" data-t="arrived"></th><th scope="col" class="r" style="width:14%" data-t="cap_used"></th><th scope="col" style="width:30%" data-t="note"></th></tr></thead><tbody id="ctb"></tbody></table></div>
+    <div id="dayv" class="col"></div>
+    <div style="display:flex;gap:10px;flex-wrap:wrap"><button class="b2" type="button" id="rpl" data-t="run_plan"></button><button class="b2" type="button" id="rsc" data-t="run_score"></button><span class="msg" id="rmsg"></span></div>
+  </section>
+
+  <section class="card col hide" id="v-far">
+    <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center">
+      <input id="q" style="flex:1 1 280px" data-ph="search_ph" aria-label="Search">
+      <label style="display:flex;align-items:center;gap:8px;min-height:44px"><input type="checkbox" id="flg" style="width:18px;height:18px"><span data-t="only_flags"></span></label>
+      <span class="muted" id="fn"></span>
+    </div>
+    <div class="scroll"><table class="t"><thead><tr><th scope="col" data-t="farmer"></th><th scope="col" data-t="village"></th><th scope="col" data-t="farm"></th><th scope="col" data-t="ndvi_trend"></th><th scope="col" data-t="stage"></th><th scope="col" class="r" data-t="queue"></th><th scope="col" data-t="exp_cut"></th><th scope="col" class="r" data-t="wait"></th><th scope="col" data-t="payment"></th><th scope="col" data-t="member"></th></tr></thead><tbody id="ftb"></tbody></table></div>
+  </section>
+
+  <section class="card col hide" id="v-imp">
+    <div class="head" style="justify-content:space-between"><h2 data-t="impact_title"></h2><span class="muted" data-t="impact_src"></span></div>
+    <div class="scroll"><table class="t"><thead><tr><th scope="col" style="width:40%" data-t="measure"></th><th scope="col" class="r" style="width:30%" data-t="last_season"></th><th scope="col" class="r" style="width:30%" data-t="this_plan"></th></tr></thead><tbody id="itb"></tbody></table></div>
+    <div id="ichart"></div>
+    <p class="muted" data-t="impact_note"></p>
+  </section>
+</main>
+<script src="config.js"></script>
+<script src="common.js"></script>
+<script src="plan.js"></script>
+</body>
+</html>

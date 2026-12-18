@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cane Sync · Harvest desk</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600;700&family=Noto+Sans+Kannada:wght@400;600&family=Noto+Sans+Devanagari:wght@400;600&display=swap">
+<link rel="stylesheet" href="vendor/leaflet/leaflet.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-pg="index">
+<main>
+  <div class="head"><h1 data-t="p_desk"></h1><span class="muted" id="today"></span></div>
+
+  <section class="card col">
+    <h2 data-t="farms_fields"></h2>
+    <div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center">
+      <select id="fst" aria-label="Stage"><option value="" data-t="all_stages"></option><option value="Not ready" data-t="Not ready"></option><option value="Approaching" data-t="Approaching"></option><option value="Ready" data-t="Ready"></option><option value="Over-mature" data-t="Over-mature"></option></select>
+      <select id="fvl" aria-label="Village"><option value="" data-t="all_vils"></option></select>
+      <button type="button" class="b2" id="ftd" aria-pressed="false" data-t="today_only"></button>
+      <button type="button" class="b2" id="fun" aria-pressed="false"></button>
+    </div>
+    <div id="map"></div>
+    <span class="leg" style="font-size:14px"><span><i style="border:2px solid #3D4A41;background:#fff"></i><span data-t="det_field"></span></span><span><i style="background:#C5D3E6"></i><span data-t="Not ready"></span></span><span><i style="background:#F0C04A"></i><span data-t="Approaching"></span></span><span><i style="background:#1F7A4C"></i><span data-t="Ready"></span></span><span><i style="background:#5C2F1A"></i><span data-t="Over-mature"></span></span><span><i style="border:2px dashed #B7791F"></i><span data-t="unreg"></span></span></span>
+  </section>
+
+  <section class="card col">
+    <div class="head" style="justify-content:space-between"><h2 data-t="intake"></h2><span class="muted" id="capl"></span></div>
+    <div class="ibar"><span id="b3" style="background:#CFE3D5"></span><span id="b2" style="background:#4C9A6B"></span><span id="b1" style="background:#1F5E3B"></span></div>
+    <div class="leg" id="bl"></div>
+    <div class="scroll"><table class="t"><thead><tr><th scope="col" style="width:24%" data-t="farm"></th><th scope="col" style="width:16%" data-t="village"></th><th scope="col" style="width:16%" data-t="gang"></th><th scope="col" class="r" style="width:12%" data-t="planned"></th><th scope="col" class="r" style="width:12%" data-t="arrived"></th><th scope="col" style="width:20%" data-t="status"></th></tr></thead><tbody id="itb"></tbody></table></div>
+    <div class="g2 wide" style="gap:20px">
+      <form id="wbf" class="g3" style="align-items:end">
+        <label class="f"><span data-t="wb_farm"></span><select name="farm" id="wbs"></select></label>
+        <label class="f"><span data-t="wb_t"></span><input name="t" type="number" step="0.1" min="0.1" required></label>
+        <button class="b" type="submit" data-t="wb_add"></button>
+      </form>
+      <form id="crf" class="g3" style="align-items:end">
+        <label class="f" style="grid-column:span 2"><span data-t="crushed_today"></span><input name="t" type="number" step="1" min="0" required></label>
+        <button class="b2" type="submit" data-t="update"></button>
+      </form>
+    </div>
+    <p class="msg" id="imsg"></p>
+  </section>
+
+  <section class="card col">
+    <h2 data-t="disruptions"></h2>
+    <div id="rhint"></div>
+    <div class="g2 wide" style="gap:20px;align-items:start">
+      <form id="mpf" class="col" style="gap:10px">
+        <div class="g2">
+          <label class="f"><span data-t="mill_pause"></span><select name="pct"><option value="0" data-t="full_stop"></option><option value="50" data-t="reduce50"></option><option value="75" data-t="reduce75"></option></select></label>
+          <label class="f"><span data-t="reason"></span><input name="why"></label>
+          <label class="f"><span data-t="from"></span><input name="d1" type="date" required></label>
+          <label class="f"><span data-t="to"></span><input name="d2" type="date" required></label>
+        </div>
+        <button class="b red" type="submit" data-t="pause_mill"></button>
+      </form>
+      <form id="rpf" class="col" style="gap:10px">
+        <div class="g2">
+          <label class="f"><span data-t="rain_pause"></span><select name="v" id="rvl"><option value="" data-t="all_vils"></option></select></label>
+          <label class="f"><span data-t="days"></span><input name="n" type="number" min="1" max="15" value="1" required></label>
+        </div>
+        <button class="b blue" type="submit" data-t="pause_rain"></button>
+      </form>
+    </div>
+    <p class="msg" id="pmsg"></p>
+    <div><b class="muted" data-t="active_pauses"></b><div id="pls" class="col" style="gap:8px;margin-top:8px"></div></div>
+  </section>
+
+  <section class="card col">
+    <h2 data-t="queue"></h2>
+    <div class="g2 wide" style="gap:20px;align-items:start">
+      <div class="col">
+        <div class="g3" id="qk"></div>
+        <div class="g2 muted" id="qs" style="color:#3D4A41"></div>
+      </div>
+      <div class="col" style="gap:8px">
+        <b class="muted" data-t="next_line"></b>
+        <ol id="qn" style="margin:0;padding-left:20px;display:flex;flex-direction:column;gap:6px"></ol>
+      </div>
+    </div>
+  </section>
+</main>
+<script src="vendor/leaflet/leaflet.js"></script>
+<script src="config.js"></script>
+<script src="common.js"></script>
+<script src="desk.js"></script>
+</body>
+</html>

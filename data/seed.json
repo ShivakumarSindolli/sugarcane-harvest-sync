@@ -1,0 +1,141 @@
+{
+  "mill": {
+    "name": "Mill A (Gokak)",
+    "lat": 16.165,
+    "lon": 74.83,
+    "tcd": 5000,
+    "fee": 5000,
+    "gate_open": 480,
+    "slot_min": 30,
+    "load_t": 10
+  },
+  "cfg": {
+    "season_start": "2026-10-15",
+    "season_end": "2027-04-15",
+    "frp": 3550,
+    "ht": 800,
+    "horizon": 15,
+    "wait_cap": 60,
+    "long_wait": 42,
+    "on_time": 14,
+    "due_days": 14,
+    "lock_days": 2,
+    "propose_days": 7,
+    "brix_ok": 18,
+    "brix_mid": 16,
+    "old_age": 450,
+    "yield_ha": 100,
+    "radius_km": 15,
+    "truck_kmh": 20,
+    "cut_tph": 6,
+    "night_hour": 2,
+    "last_sq_range": "3000-6000",
+    "last_sq_idle": "",
+    "last_sq_queue": "",
+    "last_sq_wait": "",
+    "last_sq_loss": "",
+    "rain_mm": 10,
+    "ready_age": 330,
+    "near_age": 300,
+    "min_ndvi": 3,
+    "wb_tol": 1.5,
+    "tractor_t": 15,
+    "truck_t": 12,
+    "work_h": 10,
+    "load_h": 2.5,
+    "fleet_tr": 20,
+    "fleet_tk": 10
+  },
+  "varieties": [
+    "Co 86032",
+    "CoM 0265",
+    "Co 0238",
+    "CoVSI 9805"
+  ],
+  "demo": {
+    "on": 0,
+    "first": [
+      "Basavaraj",
+      "Mallappa",
+      "Shivanand",
+      "Siddappa",
+      "Ramesh",
+      "Lakshmi",
+      "Shantavva",
+      "Yallappa",
+      "Mahadev",
+      "Kallappa",
+      "Sunita",
+      "Bhimappa",
+      "Ningappa",
+      "Gangavva",
+      "Ravi",
+      "Sangappa"
+    ],
+    "last": [
+      "Patil",
+      "Kulkarni",
+      "Hosamani",
+      "Naik",
+      "Kamble",
+      "Desai",
+      "Hiremath",
+      "Gadad",
+      "Biradar",
+      "Madar"
+    ],
+    "gang_first": [
+      "Hanumant",
+      "Maruti",
+      "Shankar",
+      "Raju",
+      "Bhimsi",
+      "Yallappa",
+      "Kumar",
+      "Satyappa",
+      "Appasaheb"
+    ],
+    "gang_last": [
+      "Lamani",
+      "Pujari",
+      "Talwar",
+      "Hadimani",
+      "Walikar",
+      "Jadhav",
+      "Pawar",
+      "Kamble"
+    ],
+    "gangs": 110,
+    "gang_cap": [
+      40,
+      60
+    ]
+  },
+  "syn": {
+    "vars": {
+      "Co 86032": [
+        300,
+        22.0
+      ],
+      "CoM 0265": [
+        330,
+        21.5
+      ],
+      "Co 0238": [
+        280,
+        21.0
+      ],
+      "CoVSI 9805": [
+        310,
+        22.5
+      ]
+    },
+    "to_peak": 240,
+    "rising": 0.6,
+    "noise": 0.7,
+    "per_field": 6,
+    "min_age": 150,
+    "seed": 11,
+    "pd_noise": 40
+  }
+}

@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cane Sync · Cane Commissioner</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600;700&family=Noto+Sans+Kannada:wght@400;600&family=Noto+Sans+Devanagari:wght@400;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-pg="comm">
+<main>
+  <div class="head" style="align-items:center"><h1 data-t="comm_title"></h1><span class="chip c-info" data-t="read_only"></span><span class="muted" data-t="comm_sub"></span></div>
+  <div class="g4" id="kp"></div>
+  <div class="row">
+    <section class="card col" style="flex:1 1 520px">
+      <h2 data-t="longest"></h2>
+      <div class="scroll"><table class="t"><thead><tr><th scope="col" style="width:16%" data-t="farm"></th><th scope="col" style="width:28%" data-t="farmer"></th><th scope="col" style="width:20%" data-t="village"></th><th scope="col" style="width:18%" data-t="exp_cut"></th><th scope="col" class="r" style="width:18%" data-t="total_wait"></th></tr></thead><tbody id="lw"></tbody></table></div>
+    </section>
+    <section class="card col" style="flex:1 1 520px">
+      <h2 data-t="alloc"></h2>
+      <div class="scroll"><table class="t"><thead><tr><th scope="col" style="width:34%" data-t="mill"></th><th scope="col" class="r" style="width:22%" data-t="capacity"></th><th scope="col" class="r" style="width:22%" data-t="used7"></th><th scope="col" class="r" style="width:22%" data-t="haul"></th></tr></thead><tbody id="ml"></tbody></table></div>
+      <p class="muted" data-t="alloc_note"></p>
+      <h2 data-t="overdue_pay"></h2>
+      <div class="scroll"><table class="t"><thead><tr><th scope="col" data-t="farm"></th><th scope="col" data-t="farmer"></th><th scope="col" class="r" data-t="amount"></th><th scope="col" data-t="due"></th></tr></thead><tbody id="od"></tbody></table></div>
+    </section>
+  </div>
+  <section class="card col">
+    <h2 data-t="griev"></h2>
+    <div class="scroll"><table class="t"><thead><tr><th scope="col" style="width:5%">#</th><th scope="col" style="width:11%" data-t="date"></th><th scope="col" style="width:16%" data-t="farmer"></th><th scope="col" style="width:11%" data-t="type"></th><th scope="col" style="width:27%" data-t="text"></th><th scope="col" style="width:10%" data-t="status"></th><th scope="col" style="width:20%" data-t="reply"></th></tr></thead><tbody id="gv"></tbody></table></div>
+  </section>
+  <section class="card col">
+    <div class="head" style="justify-content:space-between"><h2 data-t="audit"></h2><span class="muted" id="ac"></span></div>
+    <div class="scroll" style="max-height:520px;overflow:auto"><table class="t"><thead><tr><th scope="col" style="width:13%" data-t="time"></th><th scope="col" style="width:11%" data-t="change"></th><th scope="col" style="width:11%" data-t="farm"></th><th scope="col" style="width:10%" data-t="from"></th><th scope="col" style="width:10%" data-t="to"></th><th scope="col" style="width:11%" data-t="by"></th><th scope="col" style="width:34%" data-t="reason"></th></tr></thead><tbody id="au"></tbody></table></div>
+  </section>
+</main>
+<script src="config.js"></script>
+<script src="common.js"></script>
+<script src="comm.js"></script>
+</body>
+</html>

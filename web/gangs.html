@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cane Sync · Gangs</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600;700&family=Noto+Sans+Kannada:wght@400;600&family=Noto+Sans+Devanagari:wght@400;600&display=swap">
+<link rel="stylesheet" href="vendor/leaflet/leaflet.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-pg="gangs">
+<main>
+  <div class="head" style="align-items:center"><h1 data-t="p_gangs"></h1><label class="f" style="flex-direction:row;align-items:center"><span data-t="day"></span><select id="day"></select></label></div>
+  <div class="g4" id="kp"></div>
+  <div class="row">
+    <section class="card mapc" style="flex:1 1 520px;min-width:0"><h2 style="padding:16px 20px;border-bottom:1px solid #DCE3DC" data-t="routes"></h2><div id="map" style="height:420px"></div></section>
+    <section class="card col" style="flex:1 1 520px">
+      <div class="head" style="justify-content:space-between"><h2 data-t="gate_title"></h2><span class="muted" id="sl"></span></div>
+      <div id="gc"></div>
+      <div class="leg"><span><i style="background:#CFE3D5"></i><span data-t="planned"></span></span><span><i style="background:#1F5E3B"></i><span data-t="arrived"></span></span></div>
+    </section>
+  </div>
+  <section class="card col">
+    <div class="head" style="justify-content:space-between;align-items:center"><h2 data-t="sheets"></h2><input id="gq" data-ph="gang_ph" aria-label="Search gangs" style="min-width:260px"></div>
+    <div class="scroll"><table class="t"><thead><tr><th scope="col" style="width:9%" data-t="gang"></th><th scope="col" style="width:16%" data-t="leader"></th><th scope="col" style="width:33%" data-t="farms"></th><th scope="col" class="r" style="width:9%" data-t="tonnes"></th><th scope="col" class="r" style="width:8%" data-t="km"></th><th scope="col" style="width:25%" data-t="slots"></th></tr></thead><tbody id="gtb"></tbody></table></div>
+  </section>
+  <section class="card col">
+    <h2 data-t="add_gang"></h2>
+    <form id="agf" class="g3" style="align-items:end">
+      <label class="f"><span data-t="code"></span><input name="code" required></label>
+      <label class="f"><span data-t="leader"></span><input name="leader" required></label>
+      <label class="f"><span data-t="phone"></span><input name="phone"></label>
+      <label class="f"><span data-t="cap_tpd"></span><input name="cap" type="number" min="1" required></label>
+      <label class="f"><span data-t="village"></span><select name="village" id="agv"></select></label>
+      <button class="b" type="submit" data-t="save"></button>
+    </form>
+    <p class="msg" id="amsg"></p>
+  </section>
+</main>
+<script src="vendor/leaflet/leaflet.js"></script>
+<script src="config.js"></script>
+<script src="common.js"></script>
+<script src="gangs.js"></script>
+</body>
+</html>

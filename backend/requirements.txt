@@ -1,0 +1,11 @@
+fastapi==0.168.1
+uvicorn[standard]==0.54.0
+pandas==3.0.5
+numpy==2.5.3
+scikit-learn==1.9.1
+joblib==1.6.0
+httpx==0.29.0
+earthengine-api
+pytest==9.1.1
+matplotlib
+notebook
